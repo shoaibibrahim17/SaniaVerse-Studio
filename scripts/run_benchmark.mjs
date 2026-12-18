@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { bundle } from '@remotion/bundler';
 import {
   ensureBrowser,
@@ -21,6 +21,34 @@ fs.mkdirSync(path.dirname(qaOutPath), { recursive: true });
 
 const glBackend = process.env.REMOTION_GL_BACKEND || 'angle';
 
+function resolveFfprobe() {
+  const probe = spawnSync('which', ['ffprobe'], { encoding: 'utf8' });
+  if (probe.status === 0 && probe.stdout.trim()) {
+    return probe.stdout.trim();
+  }
+  const pnpmDir = path.join(repoRoot, 'node_modules/.pnpm');
+  if (fs.existsSync(pnpmDir)) {
+    for (const entry of fs.readdirSync(pnpmDir)) {
+      if (entry.startsWith('@remotion+compositor-')) {
+        const pkgName = entry.split('@remotion+')[1].split('@')[0];
+        const candidate = path.join(
+          pnpmDir,
+          entry,
+          'node_modules/@remotion',
+          pkgName,
+          'ffprobe',
+        );
+        if (fs.existsSync(candidate)) {
+          return candidate;
+        }
+      }
+    }
+  }
+  throw new Error('Unable to locate ffprobe binary');
+}
+
+const ffprobeBin = resolveFfprobe();
+
 function readProcPeakRssKb() {
   try {
     const status = fs.readFileSync('/proc/self/status', 'utf8');
@@ -31,9 +59,36 @@ function readProcPeakRssKb() {
   }
 }
 
+function readSystemMemUsedMb() {
+  try {
+    const meminfo = fs.readFileSync('/proc/meminfo', 'utf8');
+    const total = Number(meminfo.match(/^MemTotal:\s+(\d+)/m)?.[1] || 0);
+    const avail = Number(meminfo.match(/^MemAvailable:\s+(\d+)/m)?.[1] || 0);
+    return Math.round((total - avail) / 1024);
+  } catch {
+    return Math.round((os.totalmem() - os.freemem()) / (1024 * 1024));
+  }
+}
+
+function readCpuTotals() {
+  const cpus = os.cpus();
+  let idle = 0;
+  let total = 0;
+  for (const cpu of cpus) {
+    idle += cpu.times.idle;
+    total +=
+      cpu.times.user +
+      cpu.times.nice +
+      cpu.times.sys +
+      cpu.times.idle +
+      cpu.times.irq;
+  }
+  return { idle, total };
+}
+
 function probeVideo(filePath) {
   const raw = execFileSync(
-    'ffprobe',
+    ffprobeBin,
     [
       '-v',
       'error',
@@ -53,10 +108,8 @@ function probeVideo(filePath) {
 
 async function main() {
   const startWall = performance.now();
-  console.log(`Ensuring browser (gl=${glBackend})...`);
-  await ensureBrowser();
+  const browserRes = await ensureBrowser();
 
-  console.log('Bundling Remotion entry...');
   const bundleStart = performance.now();
   const serveUrl = await bundle({
     entryPoint: path.join(repoRoot, 'src/index.ts'),
@@ -80,26 +133,48 @@ async function main() {
 
     const outputLocation = path.join(outDir, `${id}.mp4`);
     const cpuBefore = process.cpuUsage();
+    const sysCpuBefore = readCpuTotals();
+    const baselineMemMb = readSystemMemUsedMb();
+    let peakSysMemUsedMb = baselineMemMb;
+    let peakNodeRssMb = Math.round(process.memoryUsage().rss / (1024 * 1024));
     const loadBefore = os.loadavg();
     const t0 = performance.now();
-    let maxRssMb = Math.round(process.memoryUsage().rss / (1024 * 1024));
 
-    await renderMedia({
-      composition: comp,
-      serveUrl,
-      codec: 'h264',
-      outputLocation,
-      chromiumOptions: {
-        gl: glBackend,
-      },
-      onProgress: () => {
-        const rssMb = Math.round(process.memoryUsage().rss / (1024 * 1024));
-        if (rssMb > maxRssMb) maxRssMb = rssMb;
-      },
-    });
+    const sampler = setInterval(() => {
+      const sysUsed = readSystemMemUsedMb();
+      if (sysUsed > peakSysMemUsedMb) peakSysMemUsedMb = sysUsed;
+      const rssMb = Math.round(process.memoryUsage().rss / (1024 * 1024));
+      if (rssMb > peakNodeRssMb) peakNodeRssMb = rssMb;
+    }, 250);
+
+    try {
+      await renderMedia({
+        composition: comp,
+        serveUrl,
+        codec: 'h264',
+        outputLocation,
+        chromiumOptions: {
+          gl: glBackend,
+        },
+        onProgress: () => {
+          const sysUsed = readSystemMemUsedMb();
+          if (sysUsed > peakSysMemUsedMb) peakSysMemUsedMb = sysUsed;
+          const rssMb = Math.round(process.memoryUsage().rss / (1024 * 1024));
+          if (rssMb > peakNodeRssMb) peakNodeRssMb = rssMb;
+        },
+      });
+    } finally {
+      clearInterval(sampler);
+    }
 
     const elapsedMs = Math.round(performance.now() - t0);
     const cpuDelta = process.cpuUsage(cpuBefore);
+    const sysCpuAfter = readCpuTotals();
+    const totalDelta = Math.max(1, sysCpuAfter.total - sysCpuBefore.total);
+    const idleDelta = Math.max(0, sysCpuAfter.idle - sysCpuBefore.idle);
+    const systemCpuUtilizationPct = Number(
+      (((totalDelta - idleDelta) / totalDelta) * 100).toFixed(1),
+    );
     const loadAfter = os.loadavg();
     const stat = fs.statSync(outputLocation);
     const probe = probeVideo(outputLocation);
@@ -111,8 +186,12 @@ async function main() {
       bytes: stat.size,
       renderTimeMs: elapsedMs,
       renderSpeedFps: Number(((comp.durationInFrames / elapsedMs) * 1000).toFixed(2)),
-      nodePeakRssMb: maxRssMb,
+      nodePeakRssMb: peakNodeRssMb,
       procVmHwmKb: readProcPeakRssKb(),
+      systemMemBaselineMb: baselineMemMb,
+      systemMemPeakUsedMb: peakSysMemUsedMb,
+      systemMemDeltaPeakMb: Math.max(0, peakSysMemUsedMb - baselineMemMb),
+      systemCpuUtilizationPct,
       nodeCpuUserMs: Math.round(cpuDelta.user / 1000),
       nodeCpuSystemMs: Math.round(cpuDelta.system / 1000),
       loadAvgBefore: loadBefore,
@@ -134,6 +213,8 @@ async function main() {
       freeMemMb: Math.round(os.freemem() / (1024 * 1024)),
       nodeVersion: process.version,
     },
+    browserPath: browserRes.path,
+    ffprobeBin,
     glBackend,
     bundleTimeMs: bundleMs,
     totalWallMs: Math.round(performance.now() - startWall),
