@@ -1,0 +1,12 @@
+{
+  "engine": "Blender 5.3.1 (Cycles CPU)",
+  "outputFile": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/previews/SAN_EP001_SH11_BLENDER_540x960.mp4",
+  "bytes": 134370,
+  "frames": 84,
+  "resolution": "540x960",
+  "fps": 30,
+  "samples": 16,
+  "renderTimeSec": 696.52,
+  "renderSpeedFps": 0.12,
+  "peakRssMb": 904.9
+}

@@ -1,0 +1,38 @@
+{
+  "rdkit": {
+    "status": "ok",
+    "version": "2026.09.3",
+    "elapsed_ms": 307.54,
+    "parsed_samples": {
+      "borate_BO3_anion_model": {
+        "smiles": "[O-]B([O-])[O-]",
+        "atoms": 4,
+        "bonds": 3
+      },
+      "simple_methyl_oxoborane_schematic": {
+        "smiles": "CB#O",
+        "atoms": 3,
+        "bonds": 2
+      }
+    },
+    "etkdg_3d_embed_code": 0,
+    "etkdg_atoms": 21,
+    "exact_mol_wt": 111.105
+  },
+  "molecular_nodes": {
+    "status": "ok",
+    "bpy_version": "5.3.1",
+    "module_path": "/workspaces/.venv-cgi/lib/python3.13/site-packages/molecularnodes/__init__.py",
+    "loaded_via": "import_ok_fetch_note:FileDownloadPDBError:404 Client Error: Not Found for url: https://models.rcsb.org//tmp/tmpn1t7yinc.pdb.bcif",
+    "elapsed_ms": 4688.98
+  },
+  "manim_chemistry": {
+    "status": "ok",
+    "manim_version": "0.22.1",
+    "returncode": 0,
+    "mp4_bytes": 20949,
+    "elapsed_ms": 2413.99,
+    "stderr_tail": ""
+  },
+  "peak_rss_mb": 533.7
+}

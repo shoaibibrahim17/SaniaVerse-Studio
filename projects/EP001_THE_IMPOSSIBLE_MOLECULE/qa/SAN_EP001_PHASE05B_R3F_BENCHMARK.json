@@ -1,0 +1,70 @@
+{
+  "generatedAtUtc": "2026-12-18T10:01:59.798Z",
+  "engine": "Remotion 4.0.550 + React Three Fiber 9.8.2 + @react-three/postprocessing 3.2.2",
+  "host": {
+    "platform": "linux",
+    "arch": "x64",
+    "cpus": 4,
+    "cpuModel": "AMD EPYC 7763 64-Core Processor",
+    "totalMemMb": 15994,
+    "nodeVersion": "v24.22.2"
+  },
+  "browserPath": "/workspaces/SaniaVerse-Studio/node_modules/.remotion/chrome-headless-shell/158.0.8127.2-remotion-v3/linux64/chrome-headless-shell-linux64/chrome-headless-shell",
+  "glBackend": "swangle",
+  "bundleTimeMs": 16938,
+  "totalWallMs": 61407,
+  "pilots": [
+    {
+      "compositionId": "EP001-SH11-TripleBond",
+      "outputFile": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/previews/SAN_EP001_SH11_R3F_ENHANCED_540x960.mp4",
+      "bytes": 133908,
+      "expectedFrames": 84,
+      "actualFrames": 84,
+      "frameCountMatches": true,
+      "renderTimeMs": 16730,
+      "renderSpeedFps": 5.02,
+      "nodePeakRssMb": 1316,
+      "procVmHwmKb": 1353932,
+      "systemMemBaselineMb": 2638,
+      "systemMemPeakUsedMb": 2939,
+      "systemCpuUtilizationPct": 89.7,
+      "nodeCpuUserMs": 594,
+      "nodeCpuSystemMs": 343,
+      "ffprobeStream": {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "2.800000",
+        "nb_read_frames": "84"
+      }
+    },
+    {
+      "compositionId": "EP001-SH19-PolarityCompare",
+      "outputFile": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/previews/SAN_EP001_SH19_ENHANCED_540x960.mp4",
+      "bytes": 301190,
+      "expectedFrames": 105,
+      "actualFrames": 105,
+      "frameCountMatches": true,
+      "renderTimeMs": 23929,
+      "renderSpeedFps": 4.39,
+      "nodePeakRssMb": 342,
+      "procVmHwmKb": 1353932,
+      "systemMemBaselineMb": 1639,
+      "systemMemPeakUsedMb": 2141,
+      "systemCpuUtilizationPct": 90.4,
+      "nodeCpuUserMs": 621,
+      "nodeCpuSystemMs": 149,
+      "ffprobeStream": {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "3.500000",
+        "nb_read_frames": "105"
+      }
+    }
+  ]
+}
