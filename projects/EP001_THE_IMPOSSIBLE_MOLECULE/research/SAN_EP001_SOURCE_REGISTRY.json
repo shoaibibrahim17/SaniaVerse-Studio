@@ -1,0 +1,15 @@
+{
+  "primary": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13819911/",
+  "doi": "https://doi.org/10.1038/s41557-026-02272-w",
+  "university": "https://www.uni-wuerzburg.de/en/news-and-events/news/detail/news/oxoboranes/",
+  "independent_paper": "https://www.nature.com/articles/s41557-026-02273-9",
+  "ccdc": "https://www.ccdc.cam.ac.uk/structures",
+  "primary_evidence": {
+    "history": "Introduction / abstract",
+    "synthesis": "Results and discussion, Figure 1; Methods",
+    "geometry": "Single-crystal X-ray diffraction paragraph and Fig. 1b",
+    "mechanism": "Computational studies, Figure 3, Supplementary Tables 1\u20133",
+    "stability": "Conclusion; Methods general experimental conditions",
+    "CIF": "Data availability statement"
+  }
+}

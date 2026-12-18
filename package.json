@@ -8,7 +8,8 @@
     "typecheck": "tsc --noEmit",
     "studio": "remotion studio",
     "verify:assets": "python3 scripts/verify_assets.py",
-    "benchmark:render": "node scripts/run_benchmark.mjs"
+    "benchmark:render": "node scripts/run_benchmark.mjs",
+    "render:phase05a": "node scripts/render_phase05a_pilots.mjs"
   },
   "dependencies": {
     "@react-three/fiber": "9.8.2",

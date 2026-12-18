@@ -1,0 +1,64 @@
+{
+  "episode": "SANIA_EP001_THE_IMPOSSIBLE_MOLECULE",
+  "verified_at_utc": "2026-12-18T09:21:00Z",
+  "primary_article": {
+    "citation": "Lubczyk et al., Nature Chemistry 18, 2078-2084 (2026)",
+    "doi": "10.1038/s41557-026-02272-w",
+    "pmc_mirror": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13819911/",
+    "pmc_http_status": 200
+  },
+  "ccdc_retrieval": {
+    "endpoint": "https://www.ccdc.cam.ac.uk/structures",
+    "status": "UNAVAILABLE_AUTOMATED_ANTIBOT_GATE",
+    "reason": "CCDC Access Structures web portal enforces interactive Barracuda/FingerprintJS client verification (barracuda.js); automated CIF download without manual browser session is blocked and not bypassed.",
+    "structures": [
+      {
+        "compound_id": "1a",
+        "ccdc_id": 2540135,
+        "cif_downloaded": false,
+        "cif_sha256": null,
+        "pmc_verified_scalars": {
+          "B_O_A": "1.208(4)",
+          "B_B_A": "1.669(5)",
+          "B_B_O_deg": "176.2(2)",
+          "BO_boron_charge": 0.97,
+          "BO_pi_star_LUMO_eV": 3.13
+        }
+      },
+      {
+        "compound_id": "1b",
+        "ccdc_id": 2540129,
+        "cif_downloaded": false,
+        "cif_sha256": null,
+        "pmc_verified_scalars": {
+          "B_O_A": "1.212(2)",
+          "B_B_A": "1.660(2)",
+          "B_B_O_deg": "174.0(2)",
+          "BO_boron_charge": 0.97,
+          "BO_pi_star_LUMO_eV": 3.28
+        }
+      },
+      {
+        "compound_id": "1c",
+        "ccdc_id": 2540054,
+        "cif_downloaded": false,
+        "cif_sha256": null,
+        "pmc_verified_scalars": {
+          "B_O_A": "1.217(4)",
+          "B_B_A": "1.659(5)",
+          "B_B_O_deg": "179.5(1)",
+          "BO_boron_charge": 0.92,
+          "BO_pi_star_LUMO_eV": 2.88
+        }
+      }
+    ],
+    "transient_comparison_scalars_from_pmc": {
+      "PhBO": { "BO_boron_charge": 1.09, "BO_pi_star_LUMO_eV": 0.20 },
+      "Mes_star_BO": { "BO_boron_charge": 1.12, "BO_pi_star_LUMO_eV": 0.52 }
+    }
+  },
+  "phase05a_fallback_policy": {
+    "mode": "SCHEMATIC_VALIDATED_SCALAR_CORE",
+    "details": "Full experimental ligand coordinates and crystal packing remain blocked pending manual CIF retrieval from CCDC. SH11 and SH19 use only PMC-verified scalar B-B and B≡O bond lengths/angles with explicit R placeholder and SCHEMATIC disclosure labels."
+  }
+}

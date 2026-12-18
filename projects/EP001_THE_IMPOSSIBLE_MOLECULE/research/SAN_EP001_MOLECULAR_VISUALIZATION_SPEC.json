@@ -1,0 +1,170 @@
+{
+  "status": "PROVISIONAL. Verified scalar data, full CIF not downloaded.",
+  "sources": {
+    "primary": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13819911/",
+    "doi": "https://doi.org/10.1038/s41557-026-02272-w",
+    "university": "https://www.uni-wuerzburg.de/en/news-and-events/news/detail/news/oxoboranes/",
+    "independent_paper": "https://www.nature.com/articles/s41557-026-02273-9",
+    "ccdc": "https://www.ccdc.cam.ac.uk/structures",
+    "primary_evidence": {
+      "history": "Introduction / abstract",
+      "synthesis": "Results and discussion, Figure 1; Methods",
+      "geometry": "Single-crystal X-ray diffraction paragraph and Fig. 1b",
+      "mechanism": "Computational studies, Figure 3, Supplementary Tables 1–3",
+      "stability": "Conclusion; Methods general experimental conditions",
+      "CIF": "Data availability statement"
+    }
+  },
+  "models": [
+    {
+      "id": "1a",
+      "ccdc": 2540135,
+      "B_O_A": 1.208,
+      "B_B_A": 1.669,
+      "B_B_O_deg": 176.2,
+      "core_positions_A": {
+        "B_sub": [
+          -1.669,
+          0,
+          0
+        ],
+        "B_terminal": [
+          0,
+          0,
+          0
+        ],
+        "O": [
+          1.2053442,
+          0.0800589,
+          0
+        ]
+      },
+      "bonds": [
+        [
+          "B_sub",
+          "B_terminal",
+          1
+        ],
+        [
+          "B_terminal",
+          "O",
+          3
+        ]
+      ],
+      "computed_BO_boron_charge": 0.97,
+      "computed_B_O_pi_star_character_LUMO_eV": 3.13,
+      "coordinate_status": "constructed 3-atom core from published scalar measures; not experimental full coordinates; orientation arbitrary"
+    },
+    {
+      "id": "1b",
+      "ccdc": 2540129,
+      "B_O_A": 1.212,
+      "B_B_A": 1.66,
+      "B_B_O_deg": 174.0,
+      "core_positions_A": {
+        "B_sub": [
+          -1.66,
+          0,
+          0
+        ],
+        "B_terminal": [
+          0,
+          0,
+          0
+        ],
+        "O": [
+          1.2053605,
+          0.1266885,
+          0
+        ]
+      },
+      "bonds": [
+        [
+          "B_sub",
+          "B_terminal",
+          1
+        ],
+        [
+          "B_terminal",
+          "O",
+          3
+        ]
+      ],
+      "computed_BO_boron_charge": 0.97,
+      "computed_B_O_pi_star_character_LUMO_eV": 3.28,
+      "coordinate_status": "constructed 3-atom core from published scalar measures; not experimental full coordinates; orientation arbitrary"
+    },
+    {
+      "id": "1c",
+      "ccdc": 2540054,
+      "B_O_A": 1.217,
+      "B_B_A": 1.659,
+      "B_B_O_deg": 179.5,
+      "core_positions_A": {
+        "B_sub": [
+          -1.659,
+          0,
+          0
+        ],
+        "B_terminal": [
+          0,
+          0,
+          0
+        ],
+        "O": [
+          1.2169537,
+          0.0106202,
+          0
+        ]
+      },
+      "bonds": [
+        [
+          "B_sub",
+          "B_terminal",
+          1
+        ],
+        [
+          "B_terminal",
+          "O",
+          3
+        ]
+      ],
+      "computed_BO_boron_charge": 0.92,
+      "computed_B_O_pi_star_character_LUMO_eV": 2.88,
+      "coordinate_status": "constructed 3-atom core from published scalar measures; not experimental full coordinates; orientation arbitrary"
+    }
+  ],
+  "atom_color_mapping": {
+    "B": "#78B967",
+    "O": "#D9484E",
+    "C": "#30333D",
+    "N": "#547FD7",
+    "H": "#F1F2F6"
+  },
+  "constraints": [
+    "Use explicit chemical bond graph reviewed against Fig 1b; never infer triple bond from distance alone.",
+    "Download CIF 2540135/2540129/2540054 via CCDC; check reported IDs, parse unit cell and symmetry, resolve disorder/occupancy, preserve source metadata; validate full molecule connectivity and B–O/B–B distances; do not use guessed ligand coordinates.",
+    "If CIF unavailable, render shared simplified R–B–B≡O core only with R placeholder and explicit schematic label; do not present as complete observed structure.",
+    "Conceptual ESP surfaces are not computed DFT electron density; label schematic. No fixed electron orbits; no invented transition state.",
+    "Room-temperature stability does not establish air/water stability: experiments under dry argon or vacuum; reported amine reactivity.",
+    "Keep exact atom colors distinct from ornamental lighting; use neutral bonds; three visible sticks represent bond order convention."
+  ],
+  "components": {
+    "OxoboraneCore": "positioned SphereGeometry + CylinderGeometry, bond vectors with quaternion alignment; triple cylinders offset perpendicular camera or molecular axis; fixed explicit order",
+    "MacroWorld": "seeded instanced background particles, layered depth, limited bloom and soft ambient/rim lights",
+    "ReactivityEncounter": "frame-driven moving abstract reactant; no false product or arbitrary bond breaking",
+    "PolarityField": "symbolic gradient translucent surface, legends only when needed",
+    "SynthesisOverview": "crossfade between only verified topology states; no animated atomic reaction pathway",
+    "BorylenylHighlight": "halo around verified substituent, B–B single preserved",
+    "PolarityCompare": "synchronized cameras, same scale and qualitative symbol encoding",
+    "CompoundTrio": "3 full compounds only after CIF validation; fallback sample tokens plus shared core",
+    "CrystalReveal": "verified packing if CIF available, else labeled abstract lattice with orange/yellow material"
+  },
+  "remotion": {
+    "use": "@remotion/three ThreeCanvas + React Three Fiber; useCurrentFrame/useVideoConfig + interpolate/spring; deterministic seeded random, no wall-clock useFrame deltas or uncontrolled physics",
+    "webgl": "swangle",
+    "preview": "540x960 30 fps",
+    "final": "1080x1920 H264 30 fps",
+    "limits": "No heavy raymarch volumes; prefer sprites/instancing/translucent meshes; tune concurrency on pilot; avoid relying on GPU-only effects."
+  }
+}
