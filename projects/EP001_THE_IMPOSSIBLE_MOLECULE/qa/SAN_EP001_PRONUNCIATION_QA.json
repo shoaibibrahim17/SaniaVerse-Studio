@@ -1,0 +1,407 @@
+{
+  "episode": "SANIA_EP001_THE_IMPOSSIBLE_MOLECULE",
+  "source_audio": "SAN_EP001_NARRATION_V1.wav",
+  "asr_model": "groq/whisper-large-v3",
+  "policy": "Raw narration and verbatim ASR output preserved untouched; suspected ASR errors and pronunciation checks logged separately.",
+  "scientific_terminology_audit": [
+    {
+      "target_term": "Boron",
+      "asr_occurrences": [
+        {
+          "text": "बोरॉन",
+          "start_s": 25.34,
+          "end_s": 25.88
+        },
+        {
+          "text": "बोरॉन",
+          "start_s": 42.38,
+          "end_s": 42.86
+        }
+      ],
+      "status": "verified_in_asr",
+      "notes": "Consistent Hindi phonetic transcription."
+    },
+    {
+      "target_term": "Oxygen",
+      "asr_occurrences": [
+        {
+          "text": "ओक्सिजन",
+          "start_s": 26.2,
+          "end_s": 26.88
+        },
+        {
+          "text": "ओक्सिजन",
+          "start_s": 43.1,
+          "end_s": 43.6
+        }
+      ],
+      "status": "verified_with_orthography_note",
+      "notes": "ASR rendered vowel as 'ओक्सिजन' instead of standard 'ऑक्सीजन'; verify subtle 'o'/'aa' vowel coloration in audio."
+    },
+    {
+      "target_term": "Oxoborane",
+      "asr_occurrences": [
+        {
+          "text": "ओक्सोबोरेन",
+          "start_s": 38.12,
+          "end_s": 38.94
+        },
+        {
+          "text": "ओक्सोबोरेंस",
+          "start_s": 70.82,
+          "end_s": 71.64
+        }
+      ],
+      "status": "verified_review_pronunciation",
+      "notes": "Recognized cleanly by Whisper in both singular and plural; manually confirm crisp /ɔːreɪn/ ending in audio."
+    },
+    {
+      "target_term": "Triple bond",
+      "asr_occurrences": [
+        {
+          "text": "ट्रिपल बॉंड",
+          "start_s": 33.44,
+          "end_s": 34.14
+        }
+      ],
+      "status": "verified_in_asr",
+      "notes": "Clear Hindi transliteration."
+    },
+    {
+      "target_term": "Electron-rich chemical group",
+      "asr_occurrences": [
+        {
+          "text": "एलेक्ट्रॉन रिच केमिकल ग्रूप",
+          "start_s": 61.52,
+          "end_s": 63.36
+        }
+      ],
+      "status": "verified_with_orthography_note",
+      "notes": "All four words present cleanly; ASR used 'एलेक्ट्रॉन'/'ग्रूप' spelling."
+    },
+    {
+      "target_term": "Crystalline solids (spoken as stable crystals)",
+      "asr_occurrences": [
+        {
+          "text": "स्टेबल क्रिस्टल्स",
+          "start_s": 73.32,
+          "end_s": 74.26
+        }
+      ],
+      "status": "terminology_difference_noted",
+      "notes": "Spoken narration says 'स्टेबल क्रिस्टल्स की शकल में' rather than literal 'crystalline solids'."
+    },
+    {
+      "target_term": "Room temperature",
+      "asr_occurrences": [
+        {
+          "text": "रूम टेमपरचर",
+          "start_s": 72.16,
+          "end_s": 72.98
+        }
+      ],
+      "status": "verified_with_orthography_note",
+      "notes": "ASR dropped medial vowel ('टेमपरचर' vs 'टेम्परेचर'); listen to confirm syllable clarity."
+    }
+  ],
+  "suspected_asr_errors_and_pronunciation_concerns": [
+    {
+      "type": "suspected_asr_homophone",
+      "asr_text": "जोड़े मिलते हैं",
+      "likely_intended": "जुड़े मिलते हैं (jude milte hain — found bonded/joined)",
+      "timestamp_s": [
+        30.84,
+        31.84
+      ],
+      "severity": "medium"
+    },
+    {
+      "type": "suspected_pronunciation_or_asr_blur",
+      "asr_text": "अनीकुल",
+      "likely_intended": "अनइक्वल (unequal)",
+      "timestamp_s": [
+        46.3,
+        46.74
+      ],
+      "severity": "high",
+      "notes": "Check whether TTS/voice blurred 'unequal' or Whisper mis-segmented the English loanword."
+    },
+    {
+      "type": "suspected_asr_truncation",
+      "asr_text": "एक्सप्लॉ",
+      "likely_intended": "एक्सप्लोर (explore)",
+      "timestamp_s": [
+        20.12,
+        20.54
+      ],
+      "severity": "medium",
+      "notes": "Same word rendered 'एकस्प्लोर' at 79.86s; verify '/r/' articulation at 20.5s."
+    },
+    {
+      "type": "suspected_asr_spelling_or_inflection",
+      "asr_text": "बनानी",
+      "likely_intended": "बनाने (banane ki koshish)",
+      "timestamp_s": [
+        9.12,
+        9.5
+      ],
+      "severity": "low"
+    },
+    {
+      "type": "suspected_asr_voicing_shift",
+      "asr_text": "बेहत",
+      "likely_intended": "बेहद (behad)",
+      "timestamp_s": [
+        35.4,
+        35.82
+      ],
+      "severity": "low"
+    },
+    {
+      "type": "factual_date_check_required",
+      "asr_text": "ओक्टोबर 2026",
+      "timestamp_s": [
+        11.84,
+        13.9
+      ],
+      "severity": "high",
+      "notes": "Audio explicitly transcribes 'October 2026'; verify in Phase 02 scientific research whether the cited oxoborane discovery publication date is accurate or requires editorial verification before visual callouts."
+    },
+    {
+      "type": "minor_asr_orthography_variants",
+      "examples": [
+        {
+          "asr": "जादा",
+          "standard": "ज़्यादा",
+          "start_s": 6.58
+        },
+        {
+          "asr": "दोरान",
+          "standard": "दौरान",
+          "start_s": 57.56
+        },
+        {
+          "asr": "बलकि",
+          "standard": "बल्कि",
+          "start_s": 69.0
+        },
+        {
+          "asr": "आटम्स",
+          "standard": "एटम्स",
+          "start_s": 82.24
+        },
+        {
+          "asr": "जिने",
+          "standard": "जिन्हें",
+          "start_s": 85.84
+        },
+        {
+          "asr": "हैरातंगेस",
+          "standard": "हैरतअंगेज़",
+          "start_s": 91.54
+        }
+      ],
+      "severity": "low"
+    }
+  ],
+  "whisper_timestamp_bleed_warnings": [
+    {
+      "word": "जो",
+      "whisper_start_s": 1.28,
+      "whisper_end_s": 1.78,
+      "silence_window": {
+        "silence_start_s": 1.3228,
+        "silence_end_s": 1.681,
+        "overlap_sec": 0.358
+      },
+      "recommendation": "Snap visual/caption onset to silence_end_s during Phase 02+ timeline alignment."
+    },
+    {
+      "word": "था.",
+      "whisper_start_s": 4.3,
+      "whisper_end_s": 4.88,
+      "silence_window": {
+        "silence_start_s": 4.4452,
+        "silence_end_s": 5.3357,
+        "overlap_sec": 0.435
+      },
+      "recommendation": "Snap visual/caption onset to silence_end_s during Phase 02+ timeline alignment."
+    },
+    {
+      "word": "उन्होंने",
+      "whisper_start_s": 14.18,
+      "whisper_end_s": 15.24,
+      "silence_window": {
+        "silence_start_s": 14.205,
+        "silence_end_s": 14.9194,
+        "overlap_sec": 0.714
+      },
+      "recommendation": "Snap visual/caption onset to silence_end_s during Phase 02+ timeline alignment."
+    },
+    {
+      "word": "मैं",
+      "whisper_start_s": 17.18,
+      "whisper_end_s": 18.4,
+      "silence_window": {
+        "silence_start_s": 17.1661,
+        "silence_end_s": 17.5161,
+        "overlap_sec": 0.336
+      },
+      "recommendation": "Snap visual/caption onset to silence_end_s during Phase 02+ timeline alignment."
+    },
+    {
+      "word": "केमिस्ट्री",
+      "whisper_start_s": 21.06,
+      "whisper_end_s": 22.0,
+      "silence_window": {
+        "silence_start_s": 21.0963,
+        "silence_end_s": 21.5098,
+        "overlap_sec": 0.413
+      },
+      "recommendation": "Snap visual/caption onset to silence_end_s during Phase 02+ timeline alignment."
+    },
+    {
+      "word": "दो",
+      "whisper_start_s": 26.88,
+      "whisper_end_s": 27.66,
+      "silence_window": {
+        "silence_start_s": 26.959,
+        "silence_end_s": 27.4175,
+        "overlap_sec": 0.459
+      },
+      "recommendation": "Snap visual/caption onset to silence_end_s during Phase 02+ timeline alignment."
+    },
+    {
+      "word": "हैं",
+      "whisper_start_s": 31.42,
+      "whisper_end_s": 31.84,
+      "silence_window": {
+        "silence_start_s": 31.5341,
+        "silence_end_s": 32.3454,
+        "overlap_sec": 0.306
+      },
+      "recommendation": "Snap visual/caption onset to silence_end_s during Phase 02+ timeline alignment."
+    },
+    {
+      "word": "है,",
+      "whisper_start_s": 37.22,
+      "whisper_end_s": 37.88,
+      "silence_window": {
+        "silence_start_s": 37.283,
+        "silence_end_s": 37.8555,
+        "overlap_sec": 0.572
+      },
+      "recommendation": "Snap visual/caption onset to silence_end_s during Phase 02+ timeline alignment."
+    },
+    {
+      "word": "इसकी",
+      "whisper_start_s": 39.44,
+      "whisper_end_s": 40.56,
+      "silence_window": {
+        "silence_start_s": 39.425,
+        "silence_end_s": 40.315,
+        "overlap_sec": 0.875
+      },
+      "recommendation": "Snap visual/caption onset to silence_end_s during Phase 02+ timeline alignment."
+    },
+    {
+      "word": "थी?",
+      "whisper_start_s": 41.36,
+      "whisper_end_s": 42.06,
+      "silence_window": {
+        "silence_start_s": 41.5318,
+        "silence_end_s": 42.2994,
+        "overlap_sec": 0.528
+      },
+      "recommendation": "Snap visual/caption onset to silence_end_s during Phase 02+ timeline alignment."
+    },
+    {
+      "word": "लेकिन",
+      "whisper_start_s": 50.66,
+      "whisper_end_s": 51.88,
+      "silence_window": {
+        "silence_start_s": 50.6316,
+        "silence_end_s": 51.5345,
+        "overlap_sec": 0.875
+      },
+      "recommendation": "Snap visual/caption onset to silence_end_s during Phase 02+ timeline alignment."
+    },
+    {
+      "word": "एक",
+      "whisper_start_s": 54.1,
+      "whisper_end_s": 54.62,
+      "silence_window": {
+        "silence_start_s": 54.1423,
+        "silence_end_s": 54.4771,
+        "overlap_sec": 0.335
+      },
+      "recommendation": "Snap visual/caption onset to silence_end_s during Phase 02+ timeline alignment."
+    },
+    {
+      "word": "जिनमें",
+      "whisper_start_s": 59.66,
+      "whisper_end_s": 60.92,
+      "silence_window": {
+        "silence_start_s": 60.1639,
+        "silence_end_s": 60.4949,
+        "overlap_sec": 0.331
+      },
+      "recommendation": "Snap visual/caption onset to silence_end_s during Phase 02+ timeline alignment."
+    },
+    {
+      "word": "नतीजा",
+      "whisper_start_s": 66.14,
+      "whisper_end_s": 67.56,
+      "silence_window": {
+        "silence_start_s": 66.118,
+        "silence_end_s": 66.9167,
+        "overlap_sec": 0.777
+      },
+      "recommendation": "Snap visual/caption onset to silence_end_s during Phase 02+ timeline alignment."
+    },
+    {
+      "word": "एक",
+      "whisper_start_s": 67.56,
+      "whisper_end_s": 68.58,
+      "silence_window": {
+        "silence_start_s": 67.5844,
+        "silence_end_s": 68.286,
+        "overlap_sec": 0.702
+      },
+      "recommendation": "Snap visual/caption onset to silence_end_s during Phase 02+ timeline alignment."
+    },
+    {
+      "word": "सोचो",
+      "whisper_start_s": 80.9,
+      "whisper_end_s": 82.24,
+      "silence_window": {
+        "silence_start_s": 80.8932,
+        "silence_end_s": 81.7303,
+        "overlap_sec": 0.83
+      },
+      "recommendation": "Snap visual/caption onset to silence_end_s during Phase 02+ timeline alignment."
+    },
+    {
+      "word": "आटम्स",
+      "whisper_start_s": 82.24,
+      "whisper_end_s": 83.32,
+      "silence_window": {
+        "silence_start_s": 82.5519,
+        "silence_end_s": 82.8619,
+        "overlap_sec": 0.31
+      },
+      "recommendation": "Snap visual/caption onset to silence_end_s during Phase 02+ timeline alignment."
+    },
+    {
+      "word": "मिलते",
+      "whisper_start_s": 89.86,
+      "whisper_end_s": 90.98,
+      "silence_window": {
+        "silence_start_s": 90.3281,
+        "silence_end_s": 90.6402,
+        "overlap_sec": 0.312
+      },
+      "recommendation": "Snap visual/caption onset to silence_end_s during Phase 02+ timeline alignment."
+    }
+  ]
+}
