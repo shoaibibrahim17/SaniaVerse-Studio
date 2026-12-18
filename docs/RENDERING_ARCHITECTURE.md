@@ -11,7 +11,7 @@
 
 ## Android Termux vs. GitHub Codespaces Execution
 - **Android Termux**: `/storage/emulated/0` is mounted over FUSE with `noexec` (blocking `pnpm` symlinks and binary execution), and Termux uses Bionic libc rather than GNU `glibc`. Therefore, Android acts as the authoring, asset-verification, and control terminal (`$HOME/projects/SaniaVerse-Studio` for code + `/storage/emulated/0/SaniaVerseStudio` for media).
-- **GitHub Codespaces (`linux-x64`)**: Runs Remotion's bundled `chrome-headless-shell` and `@remotion/compositor-linux-x64-gnu` on CPU-only VMs using software WebGL (`--gl=angle` / SwiftShader).
+- **GitHub Codespaces (`linux-x64`)**: Runs Remotion's bundled `chrome-headless-shell` and `@remotion/compositor-linux-x64-gnu` on CPU-only VMs using software WebGL (`--gl=swangle`, ANGLE over SwiftShader; note `--gl=angle` fails in headless Codespaces without GPU).
 
 ## Target Profiles
 - **Preview**: `540×960`, `30 FPS`, H.264

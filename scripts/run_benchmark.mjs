@@ -19,7 +19,7 @@ const qaOutPath = path.join(
 fs.mkdirSync(outDir, { recursive: true });
 fs.mkdirSync(path.dirname(qaOutPath), { recursive: true });
 
-const glBackend = process.env.REMOTION_GL_BACKEND || 'angle';
+const glBackend = process.env.REMOTION_GL_BACKEND || 'swangle';
 
 function resolveFfprobe() {
   const probe = spawnSync('which', ['ffprobe'], { encoding: 'utf8' });

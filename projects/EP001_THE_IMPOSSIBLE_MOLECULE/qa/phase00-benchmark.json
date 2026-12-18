@@ -1,0 +1,89 @@
+{
+  "generatedAtUtc": "2026-12-18T07:42:29.276Z",
+  "host": {
+    "platform": "linux",
+    "arch": "x64",
+    "cpus": 4,
+    "cpuModel": "AMD EPYC 7763 64-Core Processor",
+    "totalMemMb": 15994,
+    "freeMemMb": 14569,
+    "nodeVersion": "v24.22.2"
+  },
+  "browserPath": "/workspaces/SaniaVerse-Studio/node_modules/.remotion/chrome-headless-shell/158.0.8127.2-remotion-v3/linux64/chrome-headless-shell-linux64/chrome-headless-shell",
+  "ffprobeBin": "/workspaces/SaniaVerse-Studio/node_modules/.pnpm/@remotion+compositor-linux-x64-gnu@4.0.550/node_modules/@remotion/compositor-linux-x64-gnu/ffprobe",
+  "glBackend": "swangle",
+  "bundleTimeMs": 3021,
+  "totalWallMs": 20127,
+  "benchmarks": [
+    {
+      "id": "TestAMotion",
+      "outputFile": "benchmarks-out/TestAMotion.mp4",
+      "bytes": 218087,
+      "renderTimeMs": 5861,
+      "renderSpeedFps": 25.59,
+      "nodePeakRssMb": 816,
+      "procVmHwmKb": 836360,
+      "systemMemBaselineMb": 2112,
+      "systemMemPeakUsedMb": 2400,
+      "systemMemDeltaPeakMb": 288,
+      "systemCpuUtilizationPct": 53.1,
+      "nodeCpuUserMs": 381,
+      "nodeCpuSystemMs": 179,
+      "loadAvgBefore": [
+        2.66,
+        2.56,
+        1.42
+      ],
+      "loadAvgAfter": [
+        3.09,
+        2.65,
+        1.45
+      ],
+      "glBackend": "swangle",
+      "ffprobeStream": {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "30/1",
+        "duration": "5.000000",
+        "nb_read_frames": "150"
+      },
+      "frameCountMatches": true
+    },
+    {
+      "id": "TestBMolecule",
+      "outputFile": "benchmarks-out/TestBMolecule.mp4",
+      "bytes": 399520,
+      "renderTimeMs": 10540,
+      "renderSpeedFps": 14.23,
+      "nodePeakRssMb": 817,
+      "procVmHwmKb": 857420,
+      "systemMemBaselineMb": 2248,
+      "systemMemPeakUsedMb": 2248,
+      "systemMemDeltaPeakMb": 0,
+      "systemCpuUtilizationPct": 90,
+      "nodeCpuUserMs": 675,
+      "nodeCpuSystemMs": 236,
+      "loadAvgBefore": [
+        3.09,
+        2.65,
+        1.45
+      ],
+      "loadAvgAfter": [
+        3.31,
+        2.71,
+        1.49
+      ],
+      "glBackend": "swangle",
+      "ffprobeStream": {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "r_frame_rate": "30/1",
+        "duration": "5.000000",
+        "nb_read_frames": "150"
+      },
+      "frameCountMatches": true
+    }
+  ]
+}
