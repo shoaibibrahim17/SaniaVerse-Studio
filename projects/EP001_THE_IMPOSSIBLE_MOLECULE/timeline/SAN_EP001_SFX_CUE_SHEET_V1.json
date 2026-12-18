@@ -1,0 +1,538 @@
+{
+  "episode": "SANIA_EP001_THE_IMPOSSIBLE_MOLECULE",
+  "sample_rate_hz": 48000,
+  "channels": 2,
+  "fps": 30,
+  "total_frames": 2798,
+  "duration_sec": 93.266667,
+  "original_narration_sha256": "886086c74c67c5579704b2ee5c6ab8ffd5c3427d647fc95cdd13fdb3e509248a",
+  "original_narration_modified": false,
+  "ducking_policy": "Dynamic narration envelope ducking (0.30x ambience / ~0.62x SFX during active speech; 0.95x in pauses)",
+  "total_cues": 23,
+  "shots": [
+    {
+      "shot_id": "SH01",
+      "engine": "THREE",
+      "start_frame": 0,
+      "end_frame_exclusive": 66,
+      "ambience_bed": "microscopic_sub_air",
+      "cues": [
+        {
+          "cue_id": "SFX_SH01_MACRO_ENTRY",
+          "generator_type": "macro_swell",
+          "start_frame": 2,
+          "start_s": 0.0667,
+          "duration_s": 1.65,
+          "end_s": 1.7167,
+          "sample_offset": 3200,
+          "gain": 0.19,
+          "pan": 0.0,
+          "purpose": "Immediate macro dolly-in entry"
+        }
+      ],
+      "rationale": "Immediate macro dolly-in entry"
+    },
+    {
+      "shot_id": "SH02",
+      "engine": "THREE",
+      "start_frame": 66,
+      "end_frame_exclusive": 162,
+      "ambience_bed": "microscopic_sub_air",
+      "cues": [
+        {
+          "cue_id": "SFX_SH02_POLARITY_ENCOUNTER",
+          "generator_type": "polarity_pulse",
+          "start_frame": 84,
+          "start_s": 2.8,
+          "duration_s": 2.1,
+          "end_s": 4.9,
+          "sample_offset": 134400,
+          "gain": 0.17,
+          "pan": 0.12,
+          "purpose": "Reactant encounter & contour deformation"
+        }
+      ],
+      "rationale": "Reactant encounter & contour deformation"
+    },
+    {
+      "shot_id": "SH03",
+      "engine": "FLOW",
+      "start_frame": 162,
+      "end_frame_exclusive": 255,
+      "ambience_bed": "clean_chemistry_lab",
+      "cues": [
+        {
+          "cue_id": "SFX_SH03_VINTAGE_INSTRUMENT",
+          "generator_type": "lab_click",
+          "start_frame": 168,
+          "start_s": 5.6,
+          "duration_s": 0.28,
+          "end_s": 5.88,
+          "sample_offset": 268800,
+          "gain": 0.16,
+          "pan": -0.18,
+          "purpose": "1960s historical lab instrument accent"
+        }
+      ],
+      "rationale": "1960s historical lab instrument accent"
+    },
+    {
+      "shot_id": "SH04",
+      "engine": "HYBRID",
+      "start_frame": 255,
+      "end_frame_exclusive": 342,
+      "ambience_bed": "clean_chemistry_lab",
+      "cues": [
+        {
+          "cue_id": "SFX_SH04_MATCH_CUT_SWISH",
+          "generator_type": "air_transition",
+          "start_frame": 259,
+          "start_s": 8.6333,
+          "duration_s": 0.75,
+          "end_s": 9.3833,
+          "sample_offset": 414400,
+          "gain": 0.15,
+          "pan": 0.0,
+          "purpose": "Era match-cut transition"
+        }
+      ],
+      "rationale": "Era match-cut transition"
+    },
+    {
+      "shot_id": "SH05",
+      "engine": "FLOW",
+      "start_frame": 342,
+      "end_frame_exclusive": 426,
+      "ambience_bed": "clean_chemistry_lab",
+      "cues": [
+        {
+          "cue_id": "SFX_SH05_MODERN_CONSOLE",
+          "generator_type": "lab_click",
+          "start_frame": 352,
+          "start_s": 11.7333,
+          "duration_s": 0.24,
+          "end_s": 11.9733,
+          "sample_offset": 563200,
+          "gain": 0.15,
+          "pan": 0.15,
+          "purpose": "Modern equipment tactile focus pull"
+        }
+      ],
+      "rationale": "Modern equipment tactile focus pull"
+    },
+    {
+      "shot_id": "SH06",
+      "engine": "FLOW",
+      "start_frame": 426,
+      "end_frame_exclusive": 516,
+      "ambience_bed": "clean_chemistry_lab",
+      "cues": [
+        {
+          "cue_id": "SFX_SH06_AMBER_VIAL_CHIME",
+          "generator_type": "glass_chime",
+          "start_frame": 442,
+          "start_s": 14.7333,
+          "duration_s": 1.4,
+          "end_s": 16.1333,
+          "sample_offset": 707200,
+          "gain": 0.13,
+          "pan": 0.0,
+          "purpose": "Sealed amber crystal vial sweep"
+        }
+      ],
+      "rationale": "Sealed amber crystal vial sweep"
+    },
+    {
+      "shot_id": "SH07",
+      "engine": "FLOW",
+      "start_frame": 516,
+      "end_frame_exclusive": 630,
+      "ambience_bed": "clean_chemistry_lab",
+      "cues": [],
+      "rationale": "Voice priority — clean pause/delivery"
+    },
+    {
+      "shot_id": "SH08",
+      "engine": "HYBRID",
+      "start_frame": 630,
+      "end_frame_exclusive": 759,
+      "ambience_bed": "clean_chemistry_lab",
+      "cues": [
+        {
+          "cue_id": "SFX_SH08_HOLO_PLATFORM_ON",
+          "generator_type": "holo_activate",
+          "start_frame": 652,
+          "start_s": 21.7333,
+          "duration_s": 1.15,
+          "end_s": 22.8833,
+          "sample_offset": 1043200,
+          "gain": 0.16,
+          "pan": 0.22,
+          "purpose": "Holographic platform activation on gesture"
+        }
+      ],
+      "rationale": "Holographic platform activation on gesture"
+    },
+    {
+      "shot_id": "SH09",
+      "engine": "THREE",
+      "start_frame": 759,
+      "end_frame_exclusive": 852,
+      "ambience_bed": "microscopic_sub_air",
+      "cues": [
+        {
+          "cue_id": "SFX_SH09_ELEMENT_ORBIT",
+          "generator_type": "macro_swell",
+          "start_frame": 759,
+          "start_s": 25.3,
+          "duration_s": 1.35,
+          "end_s": 26.65,
+          "sample_offset": 1214400,
+          "gain": 0.16,
+          "pan": -0.1,
+          "purpose": "Cut into microscopic B & O space"
+        }
+      ],
+      "rationale": "Cut into microscopic B & O space"
+    },
+    {
+      "shot_id": "SH10",
+      "engine": "THREE",
+      "start_frame": 852,
+      "end_frame_exclusive": 969,
+      "ambience_bed": "microscopic_sub_air",
+      "cues": [
+        {
+          "cue_id": "SFX_SH10_BORATE_NETWORK",
+          "generator_type": "crystal_shimmer",
+          "start_frame": 864,
+          "start_s": 28.8,
+          "duration_s": 1.8,
+          "end_s": 30.6,
+          "sample_offset": 1382400,
+          "gain": 0.11,
+          "pan": 0.0,
+          "purpose": "Borate structural network glide"
+        }
+      ],
+      "rationale": "Borate structural network glide"
+    },
+    {
+      "shot_id": "SH11",
+      "engine": "THREE",
+      "start_frame": 969,
+      "end_frame_exclusive": 1053,
+      "ambience_bed": "microscopic_sub_air",
+      "cues": [
+        {
+          "cue_id": "SFX_SH11_TRIPLE_BOND_RESOLVE",
+          "generator_type": "triple_bond_resolve",
+          "start_frame": 975,
+          "start_s": 32.5,
+          "duration_s": 2.25,
+          "end_s": 34.75,
+          "sample_offset": 1560000,
+          "gain": 0.22,
+          "pan": 0.0,
+          "purpose": "Staggered 3-cylinder B≡O bond formation lock"
+        }
+      ],
+      "rationale": "Staggered 3-cylinder B≡O bond formation lock"
+    },
+    {
+      "shot_id": "SH12",
+      "engine": "THREE",
+      "start_frame": 1053,
+      "end_frame_exclusive": 1182,
+      "ambience_bed": "microscopic_sub_air",
+      "cues": [
+        {
+          "cue_id": "SFX_SH12_OXOBORANE_SUB_LOCK",
+          "generator_type": "sub_impact_soft",
+          "start_frame": 1055,
+          "start_s": 35.1667,
+          "duration_s": 0.95,
+          "end_s": 36.1167,
+          "sample_offset": 1688000,
+          "gain": 0.17,
+          "pan": 0.0,
+          "purpose": "Oxoborane core reveal weight"
+        }
+      ],
+      "rationale": "Oxoborane core reveal weight"
+    },
+    {
+      "shot_id": "SH13",
+      "engine": "FLOW",
+      "start_frame": 1182,
+      "end_frame_exclusive": 1269,
+      "ambience_bed": "clean_chemistry_lab",
+      "cues": [],
+      "rationale": "Voice priority — clean pause/delivery"
+    },
+    {
+      "shot_id": "SH14",
+      "engine": "THREE",
+      "start_frame": 1269,
+      "end_frame_exclusive": 1407,
+      "ambience_bed": "microscopic_sub_air",
+      "cues": [
+        {
+          "cue_id": "SFX_SH14_UNEQUAL_POLARITY",
+          "generator_type": "polarity_pulse",
+          "start_frame": 1281,
+          "start_s": 42.7,
+          "duration_s": 2.3,
+          "end_s": 45.0,
+          "sample_offset": 2049600,
+          "gain": 0.17,
+          "pan": -0.12,
+          "purpose": "Uneven electron-density contour reveal"
+        }
+      ],
+      "rationale": "Uneven electron-density contour reveal"
+    },
+    {
+      "shot_id": "SH15",
+      "engine": "THREE",
+      "start_frame": 1407,
+      "end_frame_exclusive": 1545,
+      "ambience_bed": "microscopic_sub_air",
+      "cues": [
+        {
+          "cue_id": "SFX_SH15_REACTANT_APPROACH",
+          "generator_type": "macro_swell",
+          "start_frame": 1427,
+          "start_s": 47.5667,
+          "duration_s": 2.0,
+          "end_s": 49.5667,
+          "sample_offset": 2283200,
+          "gain": 0.16,
+          "pan": 0.15,
+          "purpose": "Approach tension before reaction freeze"
+        }
+      ],
+      "rationale": "Approach tension before reaction freeze"
+    },
+    {
+      "shot_id": "SH16",
+      "engine": "HYBRID",
+      "start_frame": 1545,
+      "end_frame_exclusive": 1692,
+      "ambience_bed": "clean_chemistry_lab",
+      "cues": [
+        {
+          "cue_id": "SFX_SH16_AFFILIATION_PANELS",
+          "generator_type": "holo_activate",
+          "start_frame": 1559,
+          "start_s": 51.9667,
+          "duration_s": 1.1,
+          "end_s": 53.0667,
+          "sample_offset": 2494400,
+          "gain": 0.14,
+          "pan": -0.2,
+          "purpose": "Dual Würzburg / Tezpur holographic panels"
+        }
+      ],
+      "rationale": "Dual Würzburg / Tezpur holographic panels"
+    },
+    {
+      "shot_id": "SH17",
+      "engine": "THREE",
+      "start_frame": 1692,
+      "end_frame_exclusive": 1800,
+      "ambience_bed": "microscopic_sub_air",
+      "cues": [
+        {
+          "cue_id": "SFX_SH17_SYNTHESIS_DISSOLVE",
+          "generator_type": "air_transition",
+          "start_frame": 1720,
+          "start_s": 57.3333,
+          "duration_s": 1.25,
+          "end_s": 58.5833,
+          "sample_offset": 2752000,
+          "gain": 0.15,
+          "pan": 0.0,
+          "purpose": "Schematic reactant-to-product crossfade"
+        }
+      ],
+      "rationale": "Schematic reactant-to-product crossfade"
+    },
+    {
+      "shot_id": "SH18",
+      "engine": "THREE",
+      "start_frame": 1800,
+      "end_frame_exclusive": 1902,
+      "ambience_bed": "microscopic_sub_air",
+      "cues": [
+        {
+          "cue_id": "SFX_SH18_BORYLENYL_HALO",
+          "generator_type": "glass_chime",
+          "start_frame": 1816,
+          "start_s": 60.5333,
+          "duration_s": 1.45,
+          "end_s": 61.9833,
+          "sample_offset": 2905600,
+          "gain": 0.14,
+          "pan": -0.16,
+          "purpose": "Electron-rich borylenyl donor halo"
+        }
+      ],
+      "rationale": "Electron-rich borylenyl donor halo"
+    },
+    {
+      "shot_id": "SH19",
+      "engine": "THREE",
+      "start_frame": 1902,
+      "end_frame_exclusive": 2007,
+      "ambience_bed": "microscopic_sub_air",
+      "cues": [
+        {
+          "cue_id": "SFX_SH19_POLARITY_COMPARE",
+          "generator_type": "polarity_compare_shift",
+          "start_frame": 1908,
+          "start_s": 63.6,
+          "duration_s": 2.65,
+          "end_s": 66.25,
+          "sample_offset": 3052800,
+          "gain": 0.2,
+          "pan": 0.0,
+          "purpose": "Split-screen polarity stabilization resolve"
+        }
+      ],
+      "rationale": "Split-screen polarity stabilization resolve"
+    },
+    {
+      "shot_id": "SH20",
+      "engine": "FLOW",
+      "start_frame": 2007,
+      "end_frame_exclusive": 2088,
+      "ambience_bed": "clean_chemistry_lab",
+      "cues": [
+        {
+          "cue_id": "SFX_SH20_REVEAL_BREATH_RISE",
+          "generator_type": "air_transition",
+          "start_frame": 2052,
+          "start_s": 68.4,
+          "duration_s": 0.85,
+          "end_s": 69.25,
+          "sample_offset": 3283200,
+          "gain": 0.12,
+          "pan": 0.0,
+          "purpose": "Subtle rising breath swell into discovery reveal"
+        }
+      ],
+      "rationale": "Subtle rising breath swell into discovery reveal"
+    },
+    {
+      "shot_id": "SH21",
+      "engine": "THREE",
+      "start_frame": 2088,
+      "end_frame_exclusive": 2160,
+      "ambience_bed": "microscopic_sub_air",
+      "cues": [
+        {
+          "cue_id": "SFX_SH21_TRIO_PEDESTALS",
+          "generator_type": "crystal_shimmer",
+          "start_frame": 2096,
+          "start_s": 69.8667,
+          "duration_s": 1.9,
+          "end_s": 71.7667,
+          "sample_offset": 3353600,
+          "gain": 0.15,
+          "pan": 0.0,
+          "purpose": "1a / 1b / 1c variant trio reveal"
+        }
+      ],
+      "rationale": "1a / 1b / 1c variant trio reveal"
+    },
+    {
+      "shot_id": "SH22",
+      "engine": "HYBRID",
+      "start_frame": 2160,
+      "end_frame_exclusive": 2292,
+      "ambience_bed": "clean_chemistry_lab",
+      "cues": [
+        {
+          "cue_id": "SFX_SH22_CRYSTAL_LATTICE",
+          "generator_type": "sub_impact_soft",
+          "start_frame": 2184,
+          "start_s": 72.8,
+          "duration_s": 1.1,
+          "end_s": 73.9,
+          "sample_offset": 3494400,
+          "gain": 0.15,
+          "pan": 0.0,
+          "purpose": "Macro push into crystalline lattice"
+        }
+      ],
+      "rationale": "Macro push into crystalline lattice"
+    },
+    {
+      "shot_id": "SH23",
+      "engine": "HYBRID",
+      "start_frame": 2292,
+      "end_frame_exclusive": 2451,
+      "ambience_bed": "clean_chemistry_lab",
+      "cues": [
+        {
+          "cue_id": "SFX_SH23_RESEARCH_DISPLAY",
+          "generator_type": "holo_activate",
+          "start_frame": 2310,
+          "start_s": 77.0,
+          "duration_s": 1.05,
+          "end_s": 78.05,
+          "sample_offset": 3696000,
+          "gain": 0.14,
+          "pan": 0.18,
+          "purpose": "Future research holographic display"
+        }
+      ],
+      "rationale": "Future research holographic display"
+    },
+    {
+      "shot_id": "SH24",
+      "engine": "FLOW",
+      "start_frame": 2451,
+      "end_frame_exclusive": 2676,
+      "ambience_bed": "microscopic_sub_air",
+      "cues": [
+        {
+          "cue_id": "SFX_SH24_MICRO_PORTAL_WONDER",
+          "generator_type": "macro_swell",
+          "start_frame": 2451,
+          "start_s": 81.7,
+          "duration_s": 2.4,
+          "end_s": 84.1,
+          "sample_offset": 3921600,
+          "gain": 0.17,
+          "pan": 0.0,
+          "purpose": "Transition into luminous molecular world"
+        }
+      ],
+      "rationale": "Transition into luminous molecular world"
+    },
+    {
+      "shot_id": "SH25",
+      "engine": "FLOW",
+      "start_frame": 2676,
+      "end_frame_exclusive": 2798,
+      "ambience_bed": "clean_chemistry_lab",
+      "cues": [
+        {
+          "cue_id": "SFX_SH25_OUTRO_RESOLVE",
+          "generator_type": "warm_resolve",
+          "start_frame": 2730,
+          "start_s": 91.0,
+          "duration_s": 1.8,
+          "end_s": 92.8,
+          "sample_offset": 4368000,
+          "gain": 0.12,
+          "pan": 0.0,
+          "purpose": "Warm airy tail on farewell"
+        }
+      ],
+      "rationale": "Warm airy tail on farewell"
+    }
+  ]
+}

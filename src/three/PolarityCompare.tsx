@@ -36,6 +36,8 @@ export interface PolarityCompareProps {
   fieldReveal: number;
   /** Subtle breathing pulse (e.g. 0.98..1.03) */
   pulseScale?: number;
+  /** Deterministic phase 0..1 for subtle charge/donor flow cues */
+  flowPhase?: number;
 }
 
 /**
@@ -47,6 +49,7 @@ export const PolarityCompare: React.FC<PolarityCompareProps> = ({
   sharedRotation,
   fieldReveal,
   pulseScale = 1,
+  flowPhase = 0,
 }) => {
   const transientBO = useMemo(
     () => ({
@@ -71,28 +74,34 @@ export const PolarityCompare: React.FC<PolarityCompareProps> = ({
     <group>
       {/* Top Tier: Transient R-B≡O */}
       <group position={[0, 1.05, 0]} rotation={sharedRotation} scale={sharedScale}>
-        <OxoboraneCore model={TRANSIENT_RBO_SCHEMATIC} bondHighlight={0.65} />
+        <OxoboraneCore model={TRANSIENT_RBO_SCHEMATIC} bondHighlight={0.75} />
         <PolarityField
           boronPosition={transientBO.b}
           oxygenPosition={transientBO.o}
-          polarityIntensity={0.95 * fieldReveal}
+          polarityIntensity={0.98 * fieldReveal}
           pulseScale={pulseScale}
+          showDipoleRings
+          phase={flowPhase}
         />
       </group>
 
       {/* Bottom Tier: Stabilized 1a (R-B-B≡O) */}
       <group position={[0, -0.95, 0]} rotation={sharedRotation} scale={sharedScale}>
-        <OxoboraneCore model={OXOBORANE_1A_SCALAR_CORE} bondHighlight={0.25} />
+        <OxoboraneCore model={OXOBORANE_1A_SCALAR_CORE} bondHighlight={0.22} />
         <BorylenylHighlight
           position={stabilizedBO.bSub}
-          radius={0.96}
+          donorTargetPosition={stabilizedBO.bTerm}
+          radius={0.95}
           intensity={fieldReveal}
+          phase={flowPhase}
         />
         <PolarityField
           boronPosition={stabilizedBO.bTerm}
           oxygenPosition={stabilizedBO.o}
-          polarityIntensity={0.42 * fieldReveal}
-          pulseScale={1 + (pulseScale - 1) * 0.4}
+          polarityIntensity={0.36 * fieldReveal}
+          pulseScale={1 + (pulseScale - 1) * 0.35}
+          showDipoleRings
+          phase={flowPhase * 0.5}
         />
       </group>
     </group>

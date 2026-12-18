@@ -11,6 +11,7 @@ import { useThree } from '@react-three/fiber';
 import { SPEC_ATOM_COLORS } from '../chemistry/oxoborane';
 import { MacroWorld } from '../three/MacroWorld';
 import { PolarityCompare } from '../three/PolarityCompare';
+import { CinematicEffects } from '../three/CinematicEffects';
 import {
   AtomKeyFooter,
   ScientificTitleBadge,
@@ -19,13 +20,12 @@ import { SANIAVERSE_THEME } from '../theme/tokens';
 import { smoothSpring } from '../animation/deterministic';
 
 /**
- * Locked comparison camera: identical magnification & vertical framing for both tiers,
- * pulled back cleanly so all 4 atoms of 1a fit inside 9:16 portrait margins.
+ * Locked comparison camera: identical magnification & vertical framing for both tiers.
  */
 const SH19LockedCamera: React.FC = () => {
   const { camera } = useThree();
   useLayoutEffect(() => {
-    camera.position.set(0, 0, 8.2);
+    camera.position.set(0, 0, 8.35);
     camera.lookAt(0, 0, 0);
     camera.updateProjectionMatrix();
   }, [camera]);
@@ -33,7 +33,7 @@ const SH19LockedCamera: React.FC = () => {
 };
 
 /**
- * SH19 — 3D Molecular Polarity Comparison (105 frames = 3.5s @ 30 FPS)
+ * SH19 — Enhanced 3D Molecular Polarity Comparison (105 frames = 3.5s @ 30 FPS)
  * Choreography: [1902, 2007), aligned narration: "ने इस मॉलिक्यूल की रियाक्टिविटी को कम कर दिया नतीजा"
  */
 export const EP001Shot19PolarityCompare: React.FC = () => {
@@ -41,24 +41,25 @@ export const EP001Shot19PolarityCompare: React.FC = () => {
   const { width, height, fps, durationInFrames } = useVideoConfig();
   const scaleFactor = width / 540;
 
-  const hudIn = 0.25 + 0.75 * smoothSpring(frame, fps, 0, 16);
-  const fieldReveal = interpolate(frame, [6, 36], [0.25, 1], {
+  const hudIn = 0.35 + 0.65 * smoothSpring(frame, fps, 0, 16);
+  const fieldReveal = interpolate(frame, [6, 34], [0.3, 1], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
     easing: Easing.out(Easing.cubic),
   });
 
   const t = frame / Math.max(1, durationInFrames - 1);
-  const sharedRotY = interpolate(t, [0, 1], [-0.18, 0.18]);
-  const sharedRotX = Math.sin(t * Math.PI) * 0.1 + 0.14;
+  const sharedRotY = interpolate(t, [0, 1], [-0.16, 0.16]);
+  const sharedRotX = Math.sin(t * Math.PI) * 0.09 + 0.14;
   const pulseScale = 1 + Math.sin(t * Math.PI * 2) * 0.025;
+  const flowPhase = (t * 1.5) % 1;
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#070612' }}>
       <ThreeCanvas
         width={width}
         height={height}
-        camera={{ position: [0, 0, 8.2], fov: 42 }}
+        camera={{ position: [0, 0, 8.35], fov: 42 }}
         style={{ width: '100%', height: '100%' }}
       >
         <SH19LockedCamera />
@@ -67,7 +68,9 @@ export const EP001Shot19PolarityCompare: React.FC = () => {
           sharedRotation={[sharedRotX, sharedRotY, 0]}
           fieldReveal={fieldReveal}
           pulseScale={pulseScale}
+          flowPhase={flowPhase}
         />
+        <CinematicEffects bloomIntensity={0.25} bloomThreshold={0.92} vignetteDarkness={0.38} />
       </ThreeCanvas>
 
       <ScientificTitleBadge
@@ -83,7 +86,7 @@ export const EP001Shot19PolarityCompare: React.FC = () => {
       <div
         style={{
           position: 'absolute',
-          top: 196 * scaleFactor,
+          top: 194 * scaleFactor,
           left: 26 * scaleFactor,
           right: 68 * scaleFactor,
           opacity: hudIn,
@@ -101,7 +104,7 @@ export const EP001Shot19PolarityCompare: React.FC = () => {
             fontFamily: SANIAVERSE_THEME.typography.mono,
           }}
         >
-          TRANSIENT R–B≡O
+          TRANSIENT R–B≡O · HIGH POLARITY
         </span>
         <span
           style={{
@@ -110,7 +113,7 @@ export const EP001Shot19PolarityCompare: React.FC = () => {
             fontFamily: SANIAVERSE_THEME.typography.mono,
           }}
         >
-          BO boron charge: +1.09 (PhBO)
+          BO B: +1.09 (PhBO)
         </span>
       </div>
 
@@ -118,7 +121,7 @@ export const EP001Shot19PolarityCompare: React.FC = () => {
       <div
         style={{
           position: 'absolute',
-          top: '48.5%',
+          top: '48.2%',
           left: 26 * scaleFactor,
           right: 68 * scaleFactor,
           height: Math.max(1, 1 * scaleFactor),
@@ -133,7 +136,7 @@ export const EP001Shot19PolarityCompare: React.FC = () => {
       <div
         style={{
           position: 'absolute',
-          top: '50.2%',
+          top: '49.8%',
           left: 26 * scaleFactor,
           right: 68 * scaleFactor,
           opacity: hudIn,
@@ -151,7 +154,7 @@ export const EP001Shot19PolarityCompare: React.FC = () => {
             fontFamily: SANIAVERSE_THEME.typography.mono,
           }}
         >
-          STABILIZED 1a (R–B–B≡O)
+          STABILIZED 1a · REDUCED POLARITY
         </span>
         <span
           style={{
@@ -160,7 +163,7 @@ export const EP001Shot19PolarityCompare: React.FC = () => {
             fontFamily: SANIAVERSE_THEME.typography.mono,
           }}
         >
-          BO boron: +0.97 • B–B 1.669 Å
+          BO B: +0.97 • B–B 1.669 Å
         </span>
       </div>
 
@@ -170,7 +173,7 @@ export const EP001Shot19PolarityCompare: React.FC = () => {
         items={[
           { color: '#4BA3FF', label: 'δ+' },
           { color: '#FF5A67', label: 'δ−' },
-          { color: '#7CEFC8', label: 'Donor' },
+          { color: '#7CEFC8', label: 'Borylenyl donor' },
           { color: SPEC_ATOM_COLORS.B, label: 'B' },
           { color: SPEC_ATOM_COLORS.O, label: 'O' },
           { color: SPEC_ATOM_COLORS.R, label: 'R' },
