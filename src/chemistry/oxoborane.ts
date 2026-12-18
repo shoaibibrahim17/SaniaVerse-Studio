@@ -39,9 +39,6 @@ export interface OxoboraneModelSpec {
   bonds: OxoboraneBond[];
 }
 
-/**
- * Simplified transient R-B≡O schematic unit for SH11 & SH19 comparison.
- */
 export const TRANSIENT_RBO_SCHEMATIC: OxoboraneModelSpec = {
   id: 'transient_rbo',
   title: 'Transient R–B≡O',
@@ -61,37 +58,80 @@ export const TRANSIENT_RBO_SCHEMATIC: OxoboraneModelSpec = {
   ],
 };
 
-/**
- * Compound 1a (CCDC 2540135) published scalar core geometry + R placeholder.
- * Full ligand coordinates remain blocked pending CCDC CIF download.
- */
-export const OXOBORANE_1A_SCALAR_CORE: OxoboraneModelSpec = {
+function makeScalarCoreSpec(opts: {
+  id: '1a' | '1b' | '1c';
+  ccdcId: number;
+  boLengthA: number;
+  bbLengthA: number;
+  bboAngleDeg: number;
+  boBoronCharge: number;
+  lumoEv: number;
+  oPos: [number, number, number];
+}): OxoboraneModelSpec {
+  return {
+    id: opts.id,
+    ccdcId: opts.ccdcId,
+    title: `Stabilized ${opts.id} (R–B–B≡O)`,
+    subtitle: `Scalar core (CCDC ${opts.ccdcId}) • Schematic R`,
+    coordinateStatus: 'schematic_scalar_core',
+    boLengthA: opts.boLengthA,
+    bbLengthA: opts.bbLengthA,
+    bboAngleDeg: opts.bboAngleDeg,
+    boBoronCharge: opts.boBoronCharge,
+    lumoEv: opts.lumoEv,
+    atoms: [
+      { id: 'R', element: 'R', label: 'R (CAAC)', positionA: [-2.85, -0.26, 0], radius: 0.44 },
+      { id: 'B_sub', element: 'B', label: 'B', positionA: [-opts.bbLengthA, 0, 0], radius: 0.5 },
+      { id: 'B_terminal', element: 'B', label: 'B', positionA: [0, 0, 0], radius: 0.5 },
+      { id: 'O', element: 'O', label: 'O', positionA: opts.oPos, radius: 0.46 },
+    ],
+    bonds: [
+      { id: 'r_bsub', from: 'R', to: 'B_sub', order: 1 },
+      { id: 'bb_single', from: 'B_sub', to: 'B_terminal', order: 1 },
+      { id: 'bo_triple', from: 'B_terminal', to: 'O', order: 3 },
+    ],
+  };
+}
+
+export const OXOBORANE_1A_SCALAR_CORE = makeScalarCoreSpec({
   id: '1a',
   ccdcId: 2540135,
-  title: 'Stabilized 1a (R–B–B≡O)',
-  subtitle: 'Scalar core (CCDC 2540135) • Schematic R',
-  coordinateStatus: 'schematic_scalar_core',
   boLengthA: 1.208,
   bbLengthA: 1.669,
   bboAngleDeg: 176.2,
   boBoronCharge: 0.97,
   lumoEv: 3.13,
-  atoms: [
-    { id: 'R', element: 'R', label: 'R (CAAC)', positionA: [-2.85, -0.28, 0], radius: 0.44 },
-    { id: 'B_sub', element: 'B', label: 'B', positionA: [-1.669, 0, 0], radius: 0.5 },
-    { id: 'B_terminal', element: 'B', label: 'B', positionA: [0, 0, 0], radius: 0.5 },
-    { id: 'O', element: 'O', label: 'O', positionA: [1.2053442, 0.0800589, 0], radius: 0.46 },
-  ],
-  bonds: [
-    { id: 'r_bsub', from: 'R', to: 'B_sub', order: 1 },
-    { id: 'bb_single', from: 'B_sub', to: 'B_terminal', order: 1 },
-    { id: 'bo_triple', from: 'B_terminal', to: 'O', order: 3 },
-  ],
-};
+  oPos: [1.2053442, 0.0800589, 0],
+});
 
-/**
- * Deterministic PRNG (Mulberry32) so particle layouts are identical across workers.
- */
+export const OXOBORANE_1B_SCALAR_CORE = makeScalarCoreSpec({
+  id: '1b',
+  ccdcId: 2540129,
+  boLengthA: 1.212,
+  bbLengthA: 1.66,
+  bboAngleDeg: 174.0,
+  boBoronCharge: 0.97,
+  lumoEv: 3.28,
+  oPos: [1.2053605, 0.1266885, 0],
+});
+
+export const OXOBORANE_1C_SCALAR_CORE = makeScalarCoreSpec({
+  id: '1c',
+  ccdcId: 2540054,
+  boLengthA: 1.217,
+  bbLengthA: 1.659,
+  bboAngleDeg: 179.5,
+  boBoronCharge: 0.92,
+  lumoEv: 2.88,
+  oPos: [1.2169537, 0.0106202, 0],
+});
+
+export const OXOBORANE_VARIANTS = [
+  OXOBORANE_1A_SCALAR_CORE,
+  OXOBORANE_1B_SCALAR_CORE,
+  OXOBORANE_1C_SCALAR_CORE,
+] as const;
+
 export function createSeededRng(seed: number): () => number {
   let a = seed >>> 0;
   return () => {

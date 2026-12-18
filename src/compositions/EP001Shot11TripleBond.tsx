@@ -23,7 +23,8 @@ import { smoothSpring } from '../animation/deterministic';
 
 /**
  * Deterministic sideways + shallow arc camera dolly for SH11
- * framed so R, B, O, and all three parallel B≡O cylinders stay unclipped in 9:16.
+ * Pulled cleanly back (z = 8.1 -> 7.45 -> 7.7) with scale 0.74 so R, B, O,
+ * and all 3 B≡O cylinders remain comfortably inside 9:16 portrait margins.
  */
 const SH11CameraRig: React.FC = () => {
   const frame = useCurrentFrame();
@@ -33,11 +34,11 @@ const SH11CameraRig: React.FC = () => {
   useLayoutEffect(() => {
     const t = frame / Math.max(1, durationInFrames - 1);
     const eased = Easing.inOut(Easing.cubic)(t);
-    const camX = interpolate(eased, [0, 1], [-0.72, 0.72]);
-    const camY = interpolate(eased, [0, 1], [0.42, -0.2]);
-    const camZ = interpolate(eased, [0, 0.5, 1], [7.6, 6.95, 7.2]);
+    const camX = interpolate(eased, [0, 1], [-0.58, 0.58]);
+    const camY = interpolate(eased, [0, 1], [0.36, -0.18]);
+    const camZ = interpolate(eased, [0, 0.5, 1], [8.1, 7.45, 7.7]);
     camera.position.set(camX, camY, camZ);
-    camera.lookAt(-0.08, 0.0, 0);
+    camera.lookAt(-0.1, 0.0, 0);
     camera.updateProjectionMatrix();
   }, [frame, durationInFrames, camera]);
 
@@ -53,7 +54,7 @@ export const EP001Shot11TripleBond: React.FC = () => {
   const { width, height, fps, durationInFrames } = useVideoConfig();
   const scaleFactor = width / 540;
 
-  const hudIn = 0.35 + 0.65 * smoothSpring(frame, fps, 0, 16);
+  const hudIn = 0.4 + 0.6 * smoothSpring(frame, fps, 0, 16);
   const tripleReveal = interpolate(frame, [8, 50], [0, 1], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
@@ -65,15 +66,15 @@ export const EP001Shot11TripleBond: React.FC = () => {
   });
 
   const t = frame / Math.max(1, durationInFrames - 1);
-  const rotY = interpolate(t, [0, 1], [-0.2, 0.24]);
-  const rotX = interpolate(t, [0, 1], [0.16, -0.05]);
+  const rotY = interpolate(t, [0, 1], [-0.18, 0.22]);
+  const rotX = interpolate(t, [0, 1], [0.15, -0.05]);
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#070612' }}>
       <ThreeCanvas
         width={width}
         height={height}
-        camera={{ position: [-0.72, 0.42, 7.6], fov: 40 }}
+        camera={{ position: [-0.58, 0.36, 8.1], fov: 40 }}
         style={{ width: '100%', height: '100%' }}
       >
         <SH11CameraRig />
@@ -81,8 +82,8 @@ export const EP001Shot11TripleBond: React.FC = () => {
         <OxoboraneCore
           model={TRANSIENT_RBO_SCHEMATIC}
           position={[0, 0.02, 0]}
-          rotation={[rotX, rotY, 0.05]}
-          scale={0.8}
+          rotation={[rotX, rotY, 0.04]}
+          scale={0.74}
           tripleRevealProgress={tripleReveal}
           bondHighlight={bondHighlight}
         />

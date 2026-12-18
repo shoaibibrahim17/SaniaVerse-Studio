@@ -10,7 +10,8 @@
     "verify:assets": "python3 scripts/verify_assets.py",
     "benchmark:render": "node scripts/run_benchmark.mjs",
     "render:phase05a": "node scripts/render_phase05a_pilots.mjs",
-    "render:phase05b": "node scripts/render_phase05b_pilots.mjs"
+    "render:phase05b": "node scripts/render_phase05b_pilots.mjs",
+    "render:phase06": "node scripts/render_phase06_cgi.mjs"
   },
   "dependencies": {
     "@react-three/fiber": "9.8.2",

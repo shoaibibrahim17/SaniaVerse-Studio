@@ -346,17 +346,17 @@
         {
           "cue_id": "SFX_SH17_SYNTHESIS_DISSOLVE",
           "generator_type": "air_transition",
-          "start_frame": 1720,
-          "start_s": 57.3333,
+          "start_frame": 1738,
+          "start_s": 57.9333,
           "duration_s": 1.25,
-          "end_s": 58.5833,
-          "sample_offset": 2752000,
+          "end_s": 59.1833,
+          "sample_offset": 2780800,
           "gain": 0.15,
           "pan": 0.0,
-          "purpose": "Schematic reactant-to-product crossfade"
+          "purpose": "Schematic reactant-to-product crossfade (frames 50-76)"
         }
       ],
-      "rationale": "Schematic reactant-to-product crossfade"
+      "rationale": "Schematic reactant-to-product crossfade (frames 50-76)"
     },
     {
       "shot_id": "SH18",

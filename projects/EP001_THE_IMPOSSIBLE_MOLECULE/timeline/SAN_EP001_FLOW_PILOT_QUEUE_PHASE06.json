@@ -1,0 +1,82 @@
+{
+  "episode": "SANIA_EP001_THE_IMPOSSIBLE_MOLECULE",
+  "phase": "PHASE_06_FLOW_PILOT_EXPORT",
+  "credits_spent": 0,
+  "manual_generation_required": true,
+  "reference_hashes": {
+    "SAN_R02_FULL_BODY.png": "4cb7f788ceb33a56010ba530069b7b81b994e8c685c6cfbef27b625676effd1c",
+    "SAN_R08_SCIENTIST_PRESENTER.png": "ceaf42ff26e1b8dc7fe94f6958b895a3774867ed2fd5e03fe53d9a9b2e6e208a",
+    "SAN_R10_SIGNATURE_CHEMISTRY_LAB.png": "d302173e23a4362ccd9215d41252cde90cd362317c48d9f56e67b963d622cb6f",
+    "SAN_R11_MICROSCOPIC_UNIVERSE.png": "d78f7cbd8ad944372ace1d7c3f8925efae8b271c2d45a6cd3166e7965744cef4",
+    "SAN_R09_CROP_SH07_INTRO_GESTURE.png": "35e6d54340f2c860782eec5066dc96a6425d144d823ec7e361539f3f66d7f5da",
+    "SAN_R06_CROP_SH24_WALK_WONDER.png": "dd1de903fa887d63a8cd0df0c7c3d01d7ac400f07ac9aa5c197c2301520f1cc9"
+  },
+  "pilot_shots": [
+    {
+      "shot_id": "SH07",
+      "file_name": "SAN_EP001_SH07.mp4",
+      "reference_files": [
+        "SAN_R08_SCIENTIST_PRESENTER.png",
+        "SAN_R10_SIGNATURE_CHEMISTRY_LAB.png",
+        "SAN_R09_SCIENTIST_GESTURES.png"
+      ],
+      "minimum_trim_seconds": 3.8,
+      "preferred_source_duration_s": 6,
+      "prompt": "Vertical 9:16 original high-end stylized 3D animated feature-film cinematography. Sania in signature chemistry lab, smiling warmly, natural introduction gesture. Camera: Eye-level medium close-up, gentle push-in. Consistent lavender/ivory/cyan/gold palette where appropriate; controlled depth of field, realistic stylized materials, continuous motion, no jump cuts. Use the attached visual identity reference: same adult character, brown eyes, lavender hijab fully covering hair and neck, modest clothing and exact costume; do not redesign. Keep a clean usable composition. Do not generate captions, readable text, logos, watermarks, extra dialogue, or music. No random atoms, incorrect chemical symbols, or fake scientific readouts. Mouth and hands unobstructed; no anatomy errors. Lip-sync candidate.",
+      "note": "Choose supported 720p+ source settings if available; no generation without approval; use exact reference order and check visual QA. For hybrid create a clean plate; post overlays separately. If grid reference is confusing, crop appropriate pose locally and replace that one reference, do not add a fourth.",
+      "phase06_status": "READY_FOR_MANUAL_GENERATION_ZERO_CREDITS_SPENT",
+      "approved_3_references": [
+        "assets/characters/sania/SAN_R08_SCIENTIST_PRESENTER.png",
+        "assets/environments/SAN_R10_SIGNATURE_CHEMISTRY_LAB.png",
+        "projects/EP001_THE_IMPOSSIBLE_MOLECULE/references/SAN_R09_CROP_SH07_INTRO_GESTURE.png"
+      ],
+      "grid_fallback_reference": "assets/characters/sania/SAN_R09_SCIENTIST_GESTURES.png",
+      "narration_window_s": [
+        17.2,
+        21.0
+      ],
+      "lip_sync_check_required": true
+    },
+    {
+      "shot_id": "SH24",
+      "file_name": "SAN_EP001_SH24.mp4",
+      "reference_files": [
+        "SAN_R02_FULL_BODY.png",
+        "SAN_R06_ADVENTURE_POSES.png",
+        "SAN_R11_MICROSCOPIC_UNIVERSE.png"
+      ],
+      "minimum_trim_seconds": 7.5,
+      "preferred_source_duration_s": 8,
+      "prompt": "Vertical 9:16 original high-end stylized 3D animated feature-film cinematography. Sania in original modest outfit explores a luminous abstract molecular world, looking around in wonder. Camera: Wide to medium tracking with believable walking; cut at natural movement. Consistent lavender/ivory/cyan/gold palette where appropriate; controlled depth of field, realistic stylized materials, continuous motion, no jump cuts. Use the attached visual identity reference: same adult character, brown eyes, lavender hijab fully covering hair and neck, modest clothing and exact costume; do not redesign. Keep a clean usable composition. Do not generate captions, readable text, logos, watermarks, extra dialogue, or music. No random atoms, incorrect chemical symbols, or fake scientific readouts. Mouth and hands unobstructed; no anatomy errors. Generate one 8-second source only if offered.",
+      "note": "Choose supported 720p+ source settings if available; no generation without approval; use exact reference order and check visual QA. For hybrid create a clean plate; post overlays separately. If grid reference is confusing, crop appropriate pose locally and replace that one reference, do not add a fourth.",
+      "phase06_status": "READY_FOR_MANUAL_GENERATION_ZERO_CREDITS_SPENT",
+      "approved_3_references": [
+        "assets/characters/sania/SAN_R02_FULL_BODY.png",
+        "projects/EP001_THE_IMPOSSIBLE_MOLECULE/references/SAN_R06_CROP_SH24_WALK_WONDER.png",
+        "assets/environments/SAN_R11_MICROSCOPIC_UNIVERSE.png"
+      ],
+      "grid_fallback_reference": "assets/characters/sania/SAN_R06_ADVENTURE_POSES.png",
+      "narration_window_s": [
+        81.7,
+        89.2
+      ],
+      "lip_sync_check_required": false
+    }
+  ],
+  "full_queue_count": 13,
+  "full_queue_shot_ids": [
+    "SH03",
+    "SH04",
+    "SH05",
+    "SH06",
+    "SH07",
+    "SH08",
+    "SH13",
+    "SH16",
+    "SH20",
+    "SH22",
+    "SH23",
+    "SH24",
+    "SH25"
+  ]
+}

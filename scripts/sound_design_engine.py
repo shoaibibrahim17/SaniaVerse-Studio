@@ -363,7 +363,7 @@ def main() -> int:
         "SH14": [{"cue_id": "SFX_SH14_UNEQUAL_POLARITY", "type": "polarity_pulse", "offset_frames": 12, "duration_s": 2.3, "gain": 0.17, "pan": -0.12, "purpose": "Uneven electron-density contour reveal"}],
         "SH15": [{"cue_id": "SFX_SH15_REACTANT_APPROACH", "type": "macro_swell", "offset_frames": 20, "duration_s": 2.0, "gain": 0.16, "pan": 0.15, "purpose": "Approach tension before reaction freeze"}],
         "SH16": [{"cue_id": "SFX_SH16_AFFILIATION_PANELS", "type": "holo_activate", "offset_frames": 14, "duration_s": 1.1, "gain": 0.14, "pan": -0.2, "purpose": "Dual Würzburg / Tezpur holographic panels"}],
-        "SH17": [{"cue_id": "SFX_SH17_SYNTHESIS_DISSOLVE", "type": "air_transition", "offset_frames": 28, "duration_s": 1.25, "gain": 0.15, "pan": 0.0, "purpose": "Schematic reactant-to-product crossfade"}],
+        "SH17": [{"cue_id": "SFX_SH17_SYNTHESIS_DISSOLVE", "type": "air_transition", "offset_frames": 46, "duration_s": 1.25, "gain": 0.15, "pan": 0.0, "purpose": "Schematic reactant-to-product crossfade (frames 50-76)"}],
         "SH18": [{"cue_id": "SFX_SH18_BORYLENYL_HALO", "type": "glass_chime", "offset_frames": 16, "duration_s": 1.45, "gain": 0.14, "pan": -0.16, "purpose": "Electron-rich borylenyl donor halo"}],
         "SH19": [{"cue_id": "SFX_SH19_POLARITY_COMPARE", "type": "polarity_compare_shift", "offset_frames": 6, "duration_s": 2.65, "gain": 0.2, "pan": 0.0, "purpose": "Split-screen polarity stabilization resolve"}],
         "SH20": [{"cue_id": "SFX_SH20_REVEAL_BREATH_RISE", "type": "air_transition", "offset_frames": 45, "duration_s": 0.85, "gain": 0.12, "pan": 0.0, "purpose": "Subtle rising breath swell into discovery reveal"}],
@@ -440,8 +440,23 @@ def main() -> int:
         write_stereo_wav(audio_dir / "SAN_EP001_SFX_STEM_48K.wav", sfx_l, sfx_r)
         write_stereo_wav(audio_dir / "SAN_EP001_FULL_MIX_PREVIEW_48K.wav", full_mix_l, full_mix_r)
 
-        # Pilot audio slices for SH11 [969..1053) and SH19 [1902..2007)
-        for sid, sf, ef in (("SH11", 969, 1053), ("SH19", 1902, 2007)):
+        # Pilot audio slices for all 13 CGI shots + SH11/SH19 legacy names
+        cgi_slices = [
+            ("SH01", 0, 66),
+            ("SH02", 66, 162),
+            ("SH09", 759, 852),
+            ("SH10", 852, 969),
+            ("SH11", 969, 1053),
+            ("SH12", 1053, 1182),
+            ("SH14", 1269, 1407),
+            ("SH15", 1407, 1545),
+            ("SH17", 1692, 1800),
+            ("SH18", 1800, 1902),
+            ("SH19", 1902, 2007),
+            ("SH21", 2088, 2160),
+            ("SH22", 2160, 2292),
+        ]
+        for sid, sf, ef in cgi_slices:
             i0 = int(round((sf / 30.0) * SR))
             i1 = int(round((ef / 30.0) * SR))
             write_stereo_wav(
@@ -449,11 +464,12 @@ def main() -> int:
                 full_mix_l[i0:i1],
                 full_mix_r[i0:i1],
             )
-            write_stereo_wav(
-                audio_dir / f"SAN_EP001_{sid}_SFX_AMB_ONLY_48K.wav",
-                ducked_bed_l[i0:i1],
-                ducked_bed_r[i0:i1],
-            )
+            if sid in ("SH11", "SH19"):
+                write_stereo_wav(
+                    audio_dir / f"SAN_EP001_{sid}_SFX_AMB_ONLY_48K.wav",
+                    ducked_bed_l[i0:i1],
+                    ducked_bed_r[i0:i1],
+                )
 
         cue_doc = {
             "episode": "SANIA_EP001_THE_IMPOSSIBLE_MOLECULE",
