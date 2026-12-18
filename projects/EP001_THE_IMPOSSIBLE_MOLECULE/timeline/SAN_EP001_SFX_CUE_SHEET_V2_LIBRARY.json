@@ -1,0 +1,442 @@
+{
+  "episode": "SANIA_EP001_THE_IMPOSSIBLE_MOLECULE",
+  "sfx_library_source": "assets/audio/SFX_LIBRARY_MANIFEST.json (14 CC0 1.0 assets)",
+  "dastaan_assets_reused": false,
+  "sample_rate_hz": 48000,
+  "channels": 2,
+  "fps": 30,
+  "total_frames": 2798,
+  "duration_sec": 93.266667,
+  "original_narration_sha256": "886086c74c67c5579704b2ee5c6ab8ffd5c3427d647fc95cdd13fdb3e509248a",
+  "original_narration_modified": false,
+  "total_cues": 21,
+  "shots": [
+    {
+      "shot_id": "SH01",
+      "engine": "THREE",
+      "start_frame": 0,
+      "end_frame_exclusive": 66,
+      "cues": [
+        {
+          "cue_id": "SFX_SH01_MACRO_BOWED_ENTRY",
+          "library_asset_id": "SV_SFX_BOWED_TENSION",
+          "license": "CC0 1.0",
+          "start_frame": 0,
+          "start_s": 0.0,
+          "duration_s": 2.1,
+          "sample_offset": 0,
+          "gain": 0.22,
+          "purpose": "Macro dolly-in molecular wonder swell"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH02",
+      "engine": "THREE",
+      "start_frame": 66,
+      "end_frame_exclusive": 162,
+      "cues": [
+        {
+          "cue_id": "SFX_SH02_REACTANT_FIELD",
+          "library_asset_id": "SV_SFX_ALIEN_HUM",
+          "license": "CC0 1.0",
+          "start_frame": 78,
+          "start_s": 2.6,
+          "duration_s": 2.4,
+          "sample_offset": 124800,
+          "gain": 0.16,
+          "purpose": "Reactant encounter & contour deformation"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH03",
+      "engine": "FLOW",
+      "start_frame": 162,
+      "end_frame_exclusive": 255,
+      "cues": [
+        {
+          "cue_id": "SFX_SH03_1960S_INSTRUMENT",
+          "library_asset_id": "SV_SFX_VINTAGE_SHUTTER",
+          "license": "CC0 1.0",
+          "start_frame": 168,
+          "start_s": 5.6,
+          "duration_s": 0.7,
+          "sample_offset": 268800,
+          "gain": 0.22,
+          "purpose": "1960s historical lab mechanical instrument click"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH04",
+      "engine": "HYBRID",
+      "start_frame": 255,
+      "end_frame_exclusive": 342,
+      "cues": [
+        {
+          "cue_id": "SFX_SH04_MATCH_CUT_LAB",
+          "library_asset_id": "SV_SFX_ELECTRO_LAB",
+          "license": "CC0 1.0",
+          "start_frame": 259,
+          "start_s": 8.6333,
+          "duration_s": 1.8,
+          "sample_offset": 414400,
+          "gain": 0.14,
+          "purpose": "Era match-cut older instruments to present"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH05",
+      "engine": "FLOW",
+      "start_frame": 342,
+      "end_frame_exclusive": 426,
+      "cues": [
+        {
+          "cue_id": "SFX_SH05_MODERN_CONSOLE",
+          "library_asset_id": "SV_SFX_MACHINE_POWER",
+          "license": "CC0 1.0",
+          "start_frame": 350,
+          "start_s": 11.6667,
+          "duration_s": 1.6,
+          "sample_offset": 560000,
+          "gain": 0.15,
+          "purpose": "Modern lab console data focus"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH06",
+      "engine": "FLOW",
+      "start_frame": 426,
+      "end_frame_exclusive": 516,
+      "cues": [
+        {
+          "cue_id": "SFX_SH06_AMBER_VIAL_GLASS",
+          "library_asset_id": "SV_SFX_GLASS_CLINK_DEEP",
+          "license": "CC0 1.0",
+          "start_frame": 440,
+          "start_s": 14.6667,
+          "duration_s": 1.5,
+          "sample_offset": 704000,
+          "gain": 0.2,
+          "purpose": "Sealed amber crystal vial glass resonance"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH07",
+      "engine": "FLOW",
+      "start_frame": 516,
+      "end_frame_exclusive": 630,
+      "cues": []
+    },
+    {
+      "shot_id": "SH08",
+      "engine": "HYBRID",
+      "start_frame": 630,
+      "end_frame_exclusive": 759,
+      "cues": [
+        {
+          "cue_id": "SFX_SH08_HOLO_PLATFORM_ON",
+          "library_asset_id": "SV_SFX_HOVER_ENGINE",
+          "license": "CC0 1.0",
+          "start_frame": 648,
+          "start_s": 21.6,
+          "duration_s": 2.2,
+          "sample_offset": 1036800,
+          "gain": 0.16,
+          "purpose": "Holographic platform R-B-B≡O hover activation"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH09",
+      "engine": "THREE",
+      "start_frame": 759,
+      "end_frame_exclusive": 852,
+      "cues": [
+        {
+          "cue_id": "SFX_SH09_ATOM_SPACE_SHIFT",
+          "library_asset_id": "SV_SFX_ALIEN_HUM",
+          "license": "CC0 1.0",
+          "start_frame": 759,
+          "start_s": 25.3,
+          "duration_s": 2.2,
+          "sample_offset": 1214400,
+          "gain": 0.14,
+          "purpose": "Microscopic B & O atomic space entry"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH10",
+      "engine": "THREE",
+      "start_frame": 852,
+      "end_frame_exclusive": 969,
+      "cues": [
+        {
+          "cue_id": "SFX_SH10_BORATE_CRYSTAL",
+          "library_asset_id": "SV_SFX_CRYSTAL_RESONANCE",
+          "license": "CC0 1.0",
+          "start_frame": 862,
+          "start_s": 28.7333,
+          "duration_s": 2.3,
+          "sample_offset": 1379200,
+          "gain": 0.14,
+          "purpose": "Borate structural network harmonic glide"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH11",
+      "engine": "THREE",
+      "start_frame": 969,
+      "end_frame_exclusive": 1053,
+      "cues": [
+        {
+          "cue_id": "SFX_SH11_TRIPLE_BOND_LOCK",
+          "library_asset_id": "SV_SFX_RISER_HIT",
+          "license": "CC0 1.0",
+          "start_frame": 973,
+          "start_s": 32.4333,
+          "duration_s": 2.5,
+          "sample_offset": 1556800,
+          "gain": 0.24,
+          "purpose": "Cinematic riser-to-lock for B≡O triple bond"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH12",
+      "engine": "THREE",
+      "start_frame": 1053,
+      "end_frame_exclusive": 1182,
+      "cues": [
+        {
+          "cue_id": "SFX_SH12_OXOBORANE_SUB_LOCK",
+          "library_asset_id": "SV_SFX_CINEMATIC_IMPACT",
+          "license": "CC0 1.0",
+          "start_frame": 1055,
+          "start_s": 35.1667,
+          "duration_s": 2.0,
+          "sample_offset": 1688000,
+          "gain": 0.22,
+          "purpose": "Oxoborane core reveal sub-impact"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH13",
+      "engine": "FLOW",
+      "start_frame": 1182,
+      "end_frame_exclusive": 1269,
+      "cues": []
+    },
+    {
+      "shot_id": "SH14",
+      "engine": "THREE",
+      "start_frame": 1269,
+      "end_frame_exclusive": 1407,
+      "cues": [
+        {
+          "cue_id": "SFX_SH14_POLARITY_FIELD",
+          "library_asset_id": "SV_SFX_HOVER_ENGINE",
+          "license": "CC0 1.0",
+          "start_frame": 1279,
+          "start_s": 42.6333,
+          "duration_s": 2.4,
+          "sample_offset": 2046400,
+          "gain": 0.15,
+          "purpose": "Uneven electron-density polarity field"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH15",
+      "engine": "THREE",
+      "start_frame": 1407,
+      "end_frame_exclusive": 1545,
+      "cues": [
+        {
+          "cue_id": "SFX_SH15_FREEZE_POWER_SHIFT",
+          "library_asset_id": "SV_SFX_MACHINE_POWER",
+          "license": "CC0 1.0",
+          "start_frame": 1425,
+          "start_s": 47.5,
+          "duration_s": 2.1,
+          "sample_offset": 2280000,
+          "gain": 0.16,
+          "purpose": "Approach tension & reactivity freeze"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH16",
+      "engine": "HYBRID",
+      "start_frame": 1545,
+      "end_frame_exclusive": 1692,
+      "cues": [
+        {
+          "cue_id": "SFX_SH16_PANEL_SWITCH",
+          "library_asset_id": "SV_SFX_AMP_SWITCH",
+          "license": "CC0 1.0",
+          "start_frame": 1559,
+          "start_s": 51.9667,
+          "duration_s": 0.35,
+          "sample_offset": 2494400,
+          "gain": 0.22,
+          "purpose": "Dual Würzburg / Tezpur holographic panel snap"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH17",
+      "engine": "THREE",
+      "start_frame": 1692,
+      "end_frame_exclusive": 1800,
+      "cues": [
+        {
+          "cue_id": "SFX_SH17_SYNTHESIS_EXPERIMENT",
+          "library_asset_id": "SV_SFX_ELECTRO_LAB",
+          "license": "CC0 1.0",
+          "start_frame": 1732,
+          "start_s": 57.7333,
+          "duration_s": 2.0,
+          "sample_offset": 2771200,
+          "gain": 0.15,
+          "purpose": "Schematic reactant-to-product synthesis dissolve"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH18",
+      "engine": "THREE",
+      "start_frame": 1800,
+      "end_frame_exclusive": 1902,
+      "cues": [
+        {
+          "cue_id": "SFX_SH18_BORYLENYL_SWELL",
+          "library_asset_id": "SV_SFX_BOWED_TENSION",
+          "license": "CC0 1.0",
+          "start_frame": 1812,
+          "start_s": 60.4,
+          "duration_s": 2.4,
+          "sample_offset": 2899200,
+          "gain": 0.16,
+          "purpose": "Electron-rich borylenyl donor stabilization"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH19",
+      "engine": "THREE",
+      "start_frame": 1902,
+      "end_frame_exclusive": 2007,
+      "cues": [
+        {
+          "cue_id": "SFX_SH19_POLARITY_COMPARE",
+          "library_asset_id": "SV_SFX_ALIEN_HUM",
+          "license": "CC0 1.0",
+          "start_frame": 1908,
+          "start_s": 63.6,
+          "duration_s": 2.5,
+          "sample_offset": 3052800,
+          "gain": 0.16,
+          "purpose": "Split-screen polarity stabilization resolve"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH20",
+      "engine": "FLOW",
+      "start_frame": 2007,
+      "end_frame_exclusive": 2088,
+      "cues": []
+    },
+    {
+      "shot_id": "SH21",
+      "engine": "THREE",
+      "start_frame": 2088,
+      "end_frame_exclusive": 2160,
+      "cues": [
+        {
+          "cue_id": "SFX_SH21_TRIO_CRYSTAL",
+          "library_asset_id": "SV_SFX_CRYSTAL_RESONANCE",
+          "license": "CC0 1.0",
+          "start_frame": 2094,
+          "start_s": 69.8,
+          "duration_s": 2.2,
+          "sample_offset": 3350400,
+          "gain": 0.16,
+          "purpose": "1a / 1b / 1c crystalline trio harmonic"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH22",
+      "engine": "HYBRID",
+      "start_frame": 2160,
+      "end_frame_exclusive": 2292,
+      "cues": [
+        {
+          "cue_id": "SFX_SH22_LATTICE_IMPACT",
+          "library_asset_id": "SV_SFX_CINEMATIC_IMPACT",
+          "license": "CC0 1.0",
+          "start_frame": 2180,
+          "start_s": 72.6667,
+          "duration_s": 2.2,
+          "sample_offset": 3488000,
+          "gain": 0.2,
+          "purpose": "Macro push into crystalline lattice"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH23",
+      "engine": "HYBRID",
+      "start_frame": 2292,
+      "end_frame_exclusive": 2451,
+      "cues": [
+        {
+          "cue_id": "SFX_SH23_RESEARCH_SWITCH",
+          "library_asset_id": "SV_SFX_AMP_SWITCH",
+          "license": "CC0 1.0",
+          "start_frame": 2308,
+          "start_s": 76.9333,
+          "duration_s": 0.35,
+          "sample_offset": 3692800,
+          "gain": 0.2,
+          "purpose": "Future research holographic display activation"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH24",
+      "engine": "FLOW",
+      "start_frame": 2451,
+      "end_frame_exclusive": 2676,
+      "cues": [
+        {
+          "cue_id": "SFX_SH24_MOLECULAR_WONDER",
+          "library_asset_id": "SV_SFX_BOWED_TENSION",
+          "license": "CC0 1.0",
+          "start_frame": 2451,
+          "start_s": 81.7,
+          "duration_s": 2.9,
+          "sample_offset": 3921600,
+          "gain": 0.2,
+          "purpose": "Atmospheric luminous molecular world swell"
+        }
+      ]
+    },
+    {
+      "shot_id": "SH25",
+      "engine": "FLOW",
+      "start_frame": 2676,
+      "end_frame_exclusive": 2798,
+      "cues": []
+    }
+  ]
+}
