@@ -20,11 +20,20 @@ import { SH22CrystalLatticePlate } from './compositions/ep001/SH22CrystalLattice
 import { SANIAVERSE_THEME } from './theme/tokens';
 
 export const RemotionRoot: React.FC = () => {
-  const { previewWidth, previewHeight, fps } = SANIAVERSE_THEME.video;
+  const { previewWidth, previewHeight, finalWidth, finalHeight, fps } =
+    SANIAVERSE_THEME.video;
   const fiveSeconds = fps * 5;
 
   return (
     <>
+      <Composition
+        id="EP001-FinalMaster-1080p"
+        component={EP001FullAssembly}
+        durationInFrames={2798}
+        fps={fps}
+        width={finalWidth}
+        height={finalHeight}
+      />
       <Composition
         id="EP001-FullAssembly"
         component={EP001FullAssembly}
