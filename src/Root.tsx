@@ -5,6 +5,7 @@ import { TestBMolecule } from './compositions/TestBMolecule';
 import { EP001Shot11TripleBond } from './compositions/EP001Shot11TripleBond';
 import { EP001Shot19PolarityCompare } from './compositions/EP001Shot19PolarityCompare';
 import { EP001MasterCgiPreview } from './compositions/EP001MasterCgiPreview';
+import { EP001FullAssembly } from './compositions/EP001FullAssembly';
 import { SH01MacroHook } from './compositions/ep001/SH01MacroHook';
 import { SH02ReactivityEncounter } from './compositions/ep001/SH02ReactivityEncounter';
 import { SH09AtomIntro } from './compositions/ep001/SH09AtomIntro';
@@ -24,6 +25,14 @@ export const RemotionRoot: React.FC = () => {
 
   return (
     <>
+      <Composition
+        id="EP001-FullAssembly"
+        component={EP001FullAssembly}
+        durationInFrames={2798}
+        fps={fps}
+        width={previewWidth}
+        height={previewHeight}
+      />
       <Composition
         id="EP001-CGI-MasterPreview"
         component={EP001MasterCgiPreview}
