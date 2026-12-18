@@ -1,0 +1,288 @@
+{
+  "generatedAtUtc": "2026-12-18T11:04:30.284Z",
+  "glBackend": "swangle",
+  "cpus": 4,
+  "totalWallMs": 641948,
+  "renders": [
+    {
+      "id": "EP001-SH01-MacroHook",
+      "file": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/previews/shots/SAN_EP001_SH01_R3F_540x960.mp4",
+      "bytes": 80969,
+      "expectedFrames": 66,
+      "actualFrames": 66,
+      "frameCountMatches": true,
+      "renderTimeMs": 16177,
+      "renderSpeedFps": 4.08,
+      "nodePeakRssMb": 330,
+      "ffprobeStream": {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "2.200000",
+        "nb_read_frames": "66"
+      }
+    },
+    {
+      "id": "EP001-SH02-ReactivityEncounter",
+      "file": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/previews/shots/SAN_EP001_SH02_R3F_540x960.mp4",
+      "bytes": 254179,
+      "expectedFrames": 96,
+      "actualFrames": 96,
+      "frameCountMatches": true,
+      "renderTimeMs": 21312,
+      "renderSpeedFps": 4.5,
+      "nodePeakRssMb": 277,
+      "ffprobeStream": {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "3.200000",
+        "nb_read_frames": "96"
+      }
+    },
+    {
+      "id": "EP001-SH09-AtomIntro",
+      "file": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/previews/shots/SAN_EP001_SH09_R3F_540x960.mp4",
+      "bytes": 147898,
+      "expectedFrames": 93,
+      "actualFrames": 93,
+      "frameCountMatches": true,
+      "renderTimeMs": 17721,
+      "renderSpeedFps": 5.25,
+      "nodePeakRssMb": 277,
+      "ffprobeStream": {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "3.100000",
+        "nb_read_frames": "93"
+      }
+    },
+    {
+      "id": "EP001-SH10-BorateMotif",
+      "file": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/previews/shots/SAN_EP001_SH10_R3F_540x960.mp4",
+      "bytes": 284115,
+      "expectedFrames": 117,
+      "actualFrames": 117,
+      "frameCountMatches": true,
+      "renderTimeMs": 22899,
+      "renderSpeedFps": 5.11,
+      "nodePeakRssMb": 277,
+      "ffprobeStream": {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "3.900000",
+        "nb_read_frames": "117"
+      }
+    },
+    {
+      "id": "EP001-SH11-TripleBond",
+      "file": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/previews/shots/SAN_EP001_SH11_R3F_FIXED_540x960.mp4",
+      "bytes": 116573,
+      "expectedFrames": 84,
+      "actualFrames": 84,
+      "frameCountMatches": true,
+      "renderTimeMs": 16163,
+      "renderSpeedFps": 5.2,
+      "nodePeakRssMb": 278,
+      "ffprobeStream": {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "2.800000",
+        "nb_read_frames": "84"
+      }
+    },
+    {
+      "id": "EP001-SH12-OxoboraneOrbit",
+      "file": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/previews/shots/SAN_EP001_SH12_R3F_540x960.mp4",
+      "bytes": 135572,
+      "expectedFrames": 129,
+      "actualFrames": 129,
+      "frameCountMatches": true,
+      "renderTimeMs": 23450,
+      "renderSpeedFps": 5.5,
+      "nodePeakRssMb": 280,
+      "ffprobeStream": {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "4.300000",
+        "nb_read_frames": "129"
+      }
+    },
+    {
+      "id": "EP001-SH14-PolarityField",
+      "file": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/previews/shots/SAN_EP001_SH14_R3F_540x960.mp4",
+      "bytes": 314167,
+      "expectedFrames": 138,
+      "actualFrames": 138,
+      "frameCountMatches": true,
+      "renderTimeMs": 29602,
+      "renderSpeedFps": 4.66,
+      "nodePeakRssMb": 281,
+      "ffprobeStream": {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "4.600000",
+        "nb_read_frames": "138"
+      }
+    },
+    {
+      "id": "EP001-SH15-ReactivityFreeze",
+      "file": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/previews/shots/SAN_EP001_SH15_R3F_540x960.mp4",
+      "bytes": 305645,
+      "expectedFrames": 138,
+      "actualFrames": 138,
+      "frameCountMatches": true,
+      "renderTimeMs": 29132,
+      "renderSpeedFps": 4.74,
+      "nodePeakRssMb": 282,
+      "ffprobeStream": {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "4.600000",
+        "nb_read_frames": "138"
+      }
+    },
+    {
+      "id": "EP001-SH17-SynthesisOverview",
+      "file": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/previews/shots/SAN_EP001_SH17_HYBRID_MANIM_R3F_540x960.mp4",
+      "bytes": 133907,
+      "expectedFrames": 108,
+      "actualFrames": 108,
+      "frameCountMatches": true,
+      "renderTimeMs": 21894,
+      "renderSpeedFps": 4.93,
+      "nodePeakRssMb": 283,
+      "ffprobeStream": {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "3.600000",
+        "nb_read_frames": "108"
+      }
+    },
+    {
+      "id": "EP001-SH18-BorylenylHighlight",
+      "file": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/previews/shots/SAN_EP001_SH18_R3F_540x960.mp4",
+      "bytes": 169312,
+      "expectedFrames": 102,
+      "actualFrames": 102,
+      "frameCountMatches": true,
+      "renderTimeMs": 18495,
+      "renderSpeedFps": 5.52,
+      "nodePeakRssMb": 283,
+      "ffprobeStream": {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "3.400000",
+        "nb_read_frames": "102"
+      }
+    },
+    {
+      "id": "EP001-SH19-PolarityCompare",
+      "file": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/previews/shots/SAN_EP001_SH19_ENLARGED_540x960.mp4",
+      "bytes": 296442,
+      "expectedFrames": 105,
+      "actualFrames": 105,
+      "frameCountMatches": true,
+      "renderTimeMs": 22106,
+      "renderSpeedFps": 4.75,
+      "nodePeakRssMb": 283,
+      "ffprobeStream": {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "3.500000",
+        "nb_read_frames": "105"
+      }
+    },
+    {
+      "id": "EP001-SH21-CompoundTrio",
+      "file": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/previews/shots/SAN_EP001_SH21_R3F_540x960.mp4",
+      "bytes": 202858,
+      "expectedFrames": 72,
+      "actualFrames": 72,
+      "frameCountMatches": true,
+      "renderTimeMs": 14353,
+      "renderSpeedFps": 5.02,
+      "nodePeakRssMb": 284,
+      "ffprobeStream": {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "2.400000",
+        "nb_read_frames": "72"
+      }
+    },
+    {
+      "id": "EP001-SH22-CrystalLattice",
+      "file": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/previews/shots/SAN_EP001_SH22_LATTICE_540x960.mp4",
+      "bytes": 908023,
+      "expectedFrames": 132,
+      "actualFrames": 132,
+      "frameCountMatches": true,
+      "renderTimeMs": 23414,
+      "renderSpeedFps": 5.64,
+      "nodePeakRssMb": 284,
+      "ffprobeStream": {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "4.400000",
+        "nb_read_frames": "132"
+      }
+    },
+    {
+      "id": "EP001-CGI-MasterPreview",
+      "file": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/previews/SAN_EP001_PHASE06_CGI_MASTER_540x960.mp4",
+      "bytes": 3862231,
+      "expectedFrames": 2798,
+      "actualFrames": 2798,
+      "frameCountMatches": true,
+      "renderTimeMs": 302382,
+      "renderSpeedFps": 9.25,
+      "nodePeakRssMb": 290,
+      "ffprobeStream": {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "93.266667",
+        "nb_read_frames": "2798"
+      }
+    }
+  ]
+}

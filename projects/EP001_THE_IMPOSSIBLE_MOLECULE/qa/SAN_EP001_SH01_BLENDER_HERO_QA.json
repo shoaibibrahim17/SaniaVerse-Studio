@@ -1,0 +1,13 @@
+{
+  "shot": "SH01",
+  "engine": "Blender 5.3.1 (Cycles CPU Hero Plate)",
+  "outputFile": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/previews/SAN_EP001_SH01_BLENDER_HERO_540x960.mp4",
+  "bytes": 100067,
+  "frames": 66,
+  "resolution": "540x960",
+  "fps": 30,
+  "samples": 12,
+  "renderTimeSec": 466.62,
+  "renderSpeedFps": 0.14,
+  "peakRssMb": 858.1
+}

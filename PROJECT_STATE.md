@@ -1,22 +1,21 @@
 # PROJECT_STATE.md — SaniaVerse Studio
 
 **Last Updated**: 2026-12-18  
-**Current Phase**: `PHASE 05B — CINEMATIC CGI BENCHMARK & SOUND DESIGN (COMPLETE; AWAITING FULL PRODUCTION APPROVAL)`  
+**Current Phase**: `PHASE 06 — FULL CGI PRODUCTION & FLOW PREP (COMPLETE; AWAITING MANUAL FLOW GENERATION)`  
 **Active Episode**: `EP001_THE_IMPOSSIBLE_MOLECULE`
 
-## Completed (Phase 00, 01, 04 Import & 05A)
-- [x] Isolated workspace initialized (`$HOME/projects/SaniaVerse-Studio` + `/storage/emulated/0/SaniaVerseStudio`), dependencies locked (`Remotion 4.0.550`, `Three.js 0.187.0`, `R3F 9.8.2`, `@react-three/postprocessing 3.2.2`, `React 19.3.1`, `TypeScript 5.9.3`).
-- [x] `SAN_EP001_NARRATION_V1.wav` verified (`93.25s`, `24000 Hz`, Mono, `pcm_s16le`, SHA-256 matched) and transcribed via Groq Whisper `large-v3`.
-- [x] Imported `SAN_EP001_PHASE04_PRODUCTION_V1.zip` and validated 25-shot, 2798-frame contiguous timeline (`validate_timeline.py` PASS).
-- [x] Verified `1a`/`1b`/`1c` scalar data against `PMC13819911`; logged CCDC CIFs (`2540135`, `2540129`, `2540054`) as anti-bot gated (`SAN_EP001_CCDC_VERIFICATION.json`).
+## Completed (Phases 00 – 05B)
+- [x] Independent workspace, locked Remotion/R3F/Postprocessing/Blender/RDKit/Manim hybrid pipeline, Phase 01 Groq Whisper ASR (`19` segments, `215` words), Phase 04 import (`25` shots / `2,798` frames), CCDC verification (`PMC13819911` scalars verified; CIFs blocked), and Phase 05B benchmark & 25-shot SFX engine.
 
-## Completed (Phase 05B)
-- [x] Evaluated 7 open-source tools and ran practical CPU Codespace pilots for `Blender 5.3.1 (bpy)`, `MolecularNodes 520.3.0`, `RDKit 2026.9.3`, `Manim 0.22.1 + Manim Chemistry 0.5.1`, and `@react-three/postprocessing 3.2.2` ([ENGINE_BENCHMARK_AND_OSS_EVALUATION.md](docs/ENGINE_BENCHMARK_AND_OSS_EVALUATION.md)).
-- [x] Built 25-shot frame-accurate SFX cue sheet (`SAN_EP001_SFX_CUE_SHEET_V1.json`) and generated `48 kHz` stereo ambience, SFX, and narration-ducked pilot mixes (`scripts/sound_design_engine.py`).
-- [x] Rendered and QA'd all 3 synchronized `540×960` (`30 FPS`, H.264 + AAC `48 kHz`) pilots: `SAN_EP001_SH11_R3F_ENHANCED_540x960.mp4`, `SAN_EP001_SH11_BLENDER_540x960.mp4`, and `SAN_EP001_SH19_ENHANCED_540x960.mp4` (`SAN_EP001_PHASE05B_QA_REPORT.md`).
-- [x] Codespace stopped (`Shutdown`); zero Google Flow credits spent; original narration WAV untouched.
+## Completed (Phase 06)
+- [x] Fixed `SH11` framing (`R`, `B`, `O` unclipped) and enlarged `SH19` mobile labels.
+- [x] Implemented all 12 `THREE` CGI shots (`SH01`, `SH02`, `SH09`, `SH10`, `SH11`, `SH12`, `SH14`, `SH15`, `SH17`, `SH18`, `SH19`, `SH21`) + `SH22` schematic crystal lattice in Remotion + R3F + Postprocessing (`swangle`).
+- [x] Rendered Manim Chemistry `SH17` 2D reaction diagram (`SAN_EP001_SH17_MANIM_540x960.mp4`) and integrated into `SH17` crossfade.
+- [x] Rendered Blender `5.3.1` Cycles CPU `SH01` hero plate (`SAN_EP001_SH01_BLENDER_HERO_540x960.mp4`, `66/66` frames, zero PIL tofu, `40mm` safe framing).
+- [x] Rendered full `2,798`-frame `540×960` (`30 FPS`, `H.264` + `AAC 48 kHz`) master CGI preview (`SAN_EP001_PHASE06_CGI_MASTER_540x960.mp4`) + all 13 individual audio-muxed shot previews.
+- [x] Prepared `SH07` & `SH24` Google Flow pilot queue (`SAN_EP001_FLOW_PILOT_QUEUE_PHASE06.json`, single-pose `512×512` crops, `0` credits spent).
+- [x] Codespace stopped (`Shutdown`); original `SAN_EP001_NARRATION_V1.wav` untouched.
 
-## Pending (Awaiting Approval to Begin Full Production)
-- [ ] Approve recommended hybrid pipeline (Remotion + R3F + Postprocessing primary, selective Blender hero plates, RDKit validation).
-- [ ] Authorize Google Flow pilot clips (`SH07`, `SH24`) and remaining `THREE` / `HYBRID` shot implementations.
-- [ ] Final `1080×1920` (`30 FPS`, H.264 + AAC `48 kHz`) master render.
+## Pending (Next Phase — Manual Flow Pilots & Final Assembly)
+- [ ] Manual Google Flow generation for pilot clips `SH07` and `SH24` (and remaining 11 Flow/Hybrid plates after pilot review).
+- [ ] Composite Flow clips + `HYBRID` overlays in Remotion and render `1080×1920` (`30 FPS`, H.264 + AAC `48 kHz`) final master.
