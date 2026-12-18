@@ -1,0 +1,69 @@
+{
+  "generatedAtUtc": "2026-12-18T09:30:27.322Z",
+  "host": {
+    "platform": "linux",
+    "arch": "x64",
+    "cpus": 4,
+    "cpuModel": "AMD EPYC 9V74 80-Core Processor",
+    "totalMemMb": 15994,
+    "nodeVersion": "v24.22.2"
+  },
+  "browserPath": "/workspaces/SaniaVerse-Studio/node_modules/.remotion/chrome-headless-shell/158.0.8127.2-remotion-v3/linux64/chrome-headless-shell-linux64/chrome-headless-shell",
+  "glBackend": "swangle",
+  "bundleTimeMs": 32422,
+  "totalWallMs": 69101,
+  "pilots": [
+    {
+      "compositionId": "EP001-SH11-TripleBond",
+      "outputFile": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/previews/SAN_EP001_SH11_PILOT_540x960.mp4",
+      "bytes": 95632,
+      "expectedFrames": 84,
+      "actualFrames": 84,
+      "frameCountMatches": true,
+      "renderTimeMs": 9933,
+      "renderSpeedFps": 8.46,
+      "nodePeakRssMb": 243,
+      "procVmHwmKb": 891076,
+      "systemMemBaselineMb": 1631,
+      "systemMemPeakUsedMb": 1993,
+      "systemCpuUtilizationPct": 89.2,
+      "nodeCpuUserMs": 667,
+      "nodeCpuSystemMs": 163,
+      "ffprobeStream": {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "2.800000",
+        "nb_read_frames": "84"
+      }
+    },
+    {
+      "compositionId": "EP001-SH19-PolarityCompare",
+      "outputFile": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/previews/SAN_EP001_SH19_PILOT_540x960.mp4",
+      "bytes": 184916,
+      "expectedFrames": 105,
+      "actualFrames": 105,
+      "frameCountMatches": true,
+      "renderTimeMs": 18780,
+      "renderSpeedFps": 5.59,
+      "nodePeakRssMb": 187,
+      "procVmHwmKb": 891076,
+      "systemMemBaselineMb": 1495,
+      "systemMemPeakUsedMb": 1991,
+      "systemCpuUtilizationPct": 94.5,
+      "nodeCpuUserMs": 602,
+      "nodeCpuSystemMs": 158,
+      "ffprobeStream": {
+        "codec_name": "h264",
+        "width": 540,
+        "height": 960,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "3.500000",
+        "nb_read_frames": "105"
+      }
+    }
+  ]
+}
