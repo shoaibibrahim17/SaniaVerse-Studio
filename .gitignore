@@ -1,0 +1,58 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*secret*
+*credentials*
+
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Large Media & Binary Production Files
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.aac
+*.flac
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.blend
+*.glb
+*.gltf
+!assets/asset-manifest.json
+
+# Remotion & Build Caches
+.remotion/
+build/
+dist/
+out/
+coverage/
+.cache/
+*.tsbuildinfo
+
+# Temporary Benchmark & QA Outputs
+benchmarks-out/
+projects/*/previews/*
+projects/*/exports/*
+projects/*/footage/raw/*
+!projects/*/previews/.gitkeep
+!projects/*/exports/.gitkeep
+!projects/*/footage/raw/.gitkeep
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

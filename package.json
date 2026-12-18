@@ -1,0 +1,30 @@
+{
+  "name": "saniaverse-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SaniaVerse Studio — Animated science and mystery short-form & documentary production engine (React + TypeScript + Remotion + Three.js)",
+  "packageManager": "pnpm@12.26.0",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "studio": "remotion studio",
+    "verify:assets": "python3 scripts/verify_assets.py",
+    "benchmark:render": "node scripts/run_benchmark.mjs"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/bundler": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "@remotion/three": "4.0.550",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "typescript": "5.9.3"
+  }
+}
