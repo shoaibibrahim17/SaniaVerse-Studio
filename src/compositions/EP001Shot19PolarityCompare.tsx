@@ -19,12 +19,13 @@ import { SANIAVERSE_THEME } from '../theme/tokens';
 import { smoothSpring } from '../animation/deterministic';
 
 /**
- * Locked comparison camera: identical magnification & vertical framing for both tiers.
+ * Locked comparison camera: identical magnification & vertical framing for both tiers,
+ * pulled back cleanly so all 4 atoms of 1a fit inside 9:16 portrait margins.
  */
 const SH19LockedCamera: React.FC = () => {
   const { camera } = useThree();
   useLayoutEffect(() => {
-    camera.position.set(0, 0, 7.6);
+    camera.position.set(0, 0, 8.2);
     camera.lookAt(0, 0, 0);
     camera.updateProjectionMatrix();
   }, [camera]);
@@ -40,17 +41,16 @@ export const EP001Shot19PolarityCompare: React.FC = () => {
   const { width, height, fps, durationInFrames } = useVideoConfig();
   const scaleFactor = width / 540;
 
-  const hudIn = smoothSpring(frame, fps, 4, 16);
-  const fieldReveal = interpolate(frame, [6, 36], [0.2, 1], {
+  const hudIn = 0.25 + 0.75 * smoothSpring(frame, fps, 0, 16);
+  const fieldReveal = interpolate(frame, [6, 36], [0.25, 1], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
     easing: Easing.out(Easing.cubic),
   });
 
   const t = frame / Math.max(1, durationInFrames - 1);
-  // Identical gentle synchronized yaw/pitch for both models (same magnification & orientation)
-  const sharedRotY = interpolate(t, [0, 1], [-0.22, 0.22]);
-  const sharedRotX = Math.sin(t * Math.PI) * 0.12 + 0.14;
+  const sharedRotY = interpolate(t, [0, 1], [-0.18, 0.18]);
+  const sharedRotX = Math.sin(t * Math.PI) * 0.1 + 0.14;
   const pulseScale = 1 + Math.sin(t * Math.PI * 2) * 0.025;
 
   return (
@@ -58,7 +58,7 @@ export const EP001Shot19PolarityCompare: React.FC = () => {
       <ThreeCanvas
         width={width}
         height={height}
-        camera={{ position: [0, 0, 7.6], fov: 42 }}
+        camera={{ position: [0, 0, 8.2], fov: 42 }}
         style={{ width: '100%', height: '100%' }}
       >
         <SH19LockedCamera />
@@ -76,14 +76,14 @@ export const EP001Shot19PolarityCompare: React.FC = () => {
         subtitle="Symbolic surface only (not computed DFT electron density)"
         scaleFactor={scaleFactor}
         opacity={hudIn}
-        yOffset={(1 - hudIn) * -14}
+        yOffset={(1 - hudIn) * -10}
       />
 
-      {/* Top Tier Callout: Transient R-B≡O */}
+      {/* Top Tier Callout above top molecule */}
       <div
         style={{
           position: 'absolute',
-          top: 172 * scaleFactor,
+          top: 196 * scaleFactor,
           left: 26 * scaleFactor,
           right: 68 * scaleFactor,
           opacity: hudIn,
@@ -95,7 +95,7 @@ export const EP001Shot19PolarityCompare: React.FC = () => {
       >
         <span
           style={{
-            fontSize: 12 * scaleFactor,
+            fontSize: 11.5 * scaleFactor,
             fontWeight: 700,
             color: '#FF9AA3',
             fontFamily: SANIAVERSE_THEME.typography.mono,
@@ -105,7 +105,7 @@ export const EP001Shot19PolarityCompare: React.FC = () => {
         </span>
         <span
           style={{
-            fontSize: 11 * scaleFactor,
+            fontSize: 10.5 * scaleFactor,
             color: SANIAVERSE_THEME.colors.slateMuted,
             fontFamily: SANIAVERSE_THEME.typography.mono,
           }}
@@ -118,7 +118,7 @@ export const EP001Shot19PolarityCompare: React.FC = () => {
       <div
         style={{
           position: 'absolute',
-          top: '50%',
+          top: '48.5%',
           left: 26 * scaleFactor,
           right: 68 * scaleFactor,
           height: Math.max(1, 1 * scaleFactor),
@@ -129,11 +129,11 @@ export const EP001Shot19PolarityCompare: React.FC = () => {
         }}
       />
 
-      {/* Bottom Tier Callout: Stabilized 1a */}
+      {/* Bottom Tier Callout above bottom molecule */}
       <div
         style={{
           position: 'absolute',
-          top: '51.5%',
+          top: '50.2%',
           left: 26 * scaleFactor,
           right: 68 * scaleFactor,
           opacity: hudIn,
@@ -145,7 +145,7 @@ export const EP001Shot19PolarityCompare: React.FC = () => {
       >
         <span
           style={{
-            fontSize: 12 * scaleFactor,
+            fontSize: 11.5 * scaleFactor,
             fontWeight: 700,
             color: '#7CEFC8',
             fontFamily: SANIAVERSE_THEME.typography.mono,
@@ -155,12 +155,12 @@ export const EP001Shot19PolarityCompare: React.FC = () => {
         </span>
         <span
           style={{
-            fontSize: 11 * scaleFactor,
+            fontSize: 10.5 * scaleFactor,
             color: SANIAVERSE_THEME.colors.slateMuted,
             fontFamily: SANIAVERSE_THEME.typography.mono,
           }}
         >
-          BO boron charge: +0.97 • B–B 1.669 Å
+          BO boron: +0.97 • B–B 1.669 Å
         </span>
       </div>
 
@@ -168,11 +168,12 @@ export const EP001Shot19PolarityCompare: React.FC = () => {
         scaleFactor={scaleFactor}
         opacity={hudIn}
         items={[
-          { color: '#4BA3FF', label: 'δ+ (Electron-poor)' },
-          { color: '#FF5A67', label: 'δ− (Electron-rich)' },
-          { color: '#7CEFC8', label: 'Borylenyl donor' },
+          { color: '#4BA3FF', label: 'δ+' },
+          { color: '#FF5A67', label: 'δ−' },
+          { color: '#7CEFC8', label: 'Donor' },
           { color: SPEC_ATOM_COLORS.B, label: 'B' },
           { color: SPEC_ATOM_COLORS.O, label: 'O' },
+          { color: SPEC_ATOM_COLORS.R, label: 'R' },
         ]}
         footnote="Locked scale/angle • CCDC 2540135 scalar core + R placeholder (CIF blocked)"
       />

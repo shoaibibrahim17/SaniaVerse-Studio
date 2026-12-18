@@ -67,12 +67,12 @@ const BondSet: React.FC<BondGeometryProps> = ({
     }
     // Order 3: central sigma cylinder + two flanking cylinders resolving radially
     const spread = tripleOffset * tripleRevealProgress;
-    const flankRadius = 0.056 * (0.4 + 0.6 * tripleRevealProgress);
+    const flankRadius = 0.044 * (0.45 + 0.55 * tripleRevealProgress);
     const flankOpacity = Math.min(1, tripleRevealProgress * 1.25);
     // Slight 20-deg tilt toward viewer for strong 3D depth separation
     const diag = perpA.clone().multiplyScalar(0.94).add(perpB.clone().multiplyScalar(0.34)).normalize();
     return [
-      { offset: new THREE.Vector3(0, 0, 0), radius: 0.064, opacity: 1 },
+      { offset: new THREE.Vector3(0, 0, 0), radius: 0.048, opacity: 1 },
       { offset: diag.clone().multiplyScalar(spread), radius: flankRadius, opacity: flankOpacity },
       { offset: diag.clone().multiplyScalar(-spread), radius: flankRadius, opacity: flankOpacity },
     ];

@@ -65,12 +65,12 @@ export const PolarityCompare: React.FC<PolarityCompareProps> = ({
     [],
   );
 
-  const sharedScale = 0.88;
+  const sharedScale = 0.56;
 
   return (
     <group>
       {/* Top Tier: Transient R-B≡O */}
-      <group position={[0, 1.55, 0]} rotation={sharedRotation} scale={sharedScale}>
+      <group position={[0, 1.05, 0]} rotation={sharedRotation} scale={sharedScale}>
         <OxoboraneCore model={TRANSIENT_RBO_SCHEMATIC} bondHighlight={0.65} />
         <PolarityField
           boronPosition={transientBO.b}
@@ -81,7 +81,7 @@ export const PolarityCompare: React.FC<PolarityCompareProps> = ({
       </group>
 
       {/* Bottom Tier: Stabilized 1a (R-B-B≡O) */}
-      <group position={[0, -1.55, 0]} rotation={sharedRotation} scale={sharedScale}>
+      <group position={[0, -0.95, 0]} rotation={sharedRotation} scale={sharedScale}>
         <OxoboraneCore model={OXOBORANE_1A_SCALAR_CORE} bondHighlight={0.25} />
         <BorylenylHighlight
           position={stabilizedBO.bSub}
