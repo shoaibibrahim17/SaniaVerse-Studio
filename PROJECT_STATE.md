@@ -1,7 +1,7 @@
 # PROJECT_STATE.md — SaniaVerse Studio
 
 **Last Updated**: 2026-12-18  
-**Current Phase**: `PHASE 06 — FULL CGI PRODUCTION & FLOW PREP (COMPLETE; AWAITING MANUAL FLOW GENERATION)`  
+**Current Phase**: `PHASE 07 — FULL EPISODE ASSEMBLY & LIP-SYNC (COMPLETE; AWAITING 1080p MASTER APPROVAL)`  
 **Active Episode**: `EP001_THE_IMPOSSIBLE_MOLECULE`
 
 ## Completed (Phases 00 – 05B)
@@ -16,6 +16,12 @@
 - [x] Prepared `SH07` & `SH24` Google Flow pilot queue (`SAN_EP001_FLOW_PILOT_QUEUE_PHASE06.json`, single-pose `512×512` crops, `0` credits spent).
 - [x] Codespace stopped (`Shutdown`); original `SAN_EP001_NARRATION_V1.wav` untouched.
 
-## Pending (Next Phase — Manual Flow Pilots & Final Assembly)
-- [ ] Manual Google Flow generation for pilot clips `SH07` and `SH24` (and remaining 11 Flow/Hybrid plates after pilot review).
-- [ ] Composite Flow clips + `HYBRID` overlays in Remotion and render `1080×1920` (`30 FPS`, H.264 + AAC `48 kHz`) final master.
+## Completed (Phase 07)
+- [x] Imported and verified all 12 Google Flow clips from `footage/raw/` (`720×1280`, `24 FPS`, decode-checked; fixed `SH7->SH07` & `SHO8->SH08`; documented in `SAN_EP001_FLOW_IMPORT_MANIFEST.json`).
+- [x] Resolved missing `SH13` via deterministic 87-frame CGI cutaway (`SH13CgiCutaway.tsx`) with zero additional Flow credits.
+- [x] Passed Wav2Lip CPU pilot on `SH07` (`17.20s–21.00s`) and rolled out to `SH25` (`89.20s–93.25s`); retained `SH08`, `SH16`, `SH20`, `SH23` as reaction/presenter shots.
+- [x] Assembled all 25 shots (`2,798` frames, `93.2667s @ 30 FPS`) in `EP001FullAssembly.tsx`, muted Flow native audio tracks, and muxed sample-exact `48 kHz` narration + ducked ambience/SFX (`SAN_EP001_PHASE07_FULL_PREVIEW_540x960.mp4`).
+- [x] Exported Visual QA, Audio QA, and Lip-Sync QA reports; transferred `540×960` preview to Android; Codespace stopped.
+
+## Pending (Next Phase — Final 1080×1920 Master Upon Approval)
+- [ ] Render `1080×1920` (`30 FPS`, H.264 + AAC `48 kHz`) final master after user review and approval of `SAN_EP001_PHASE07_FULL_PREVIEW_540x960.mp4`.
