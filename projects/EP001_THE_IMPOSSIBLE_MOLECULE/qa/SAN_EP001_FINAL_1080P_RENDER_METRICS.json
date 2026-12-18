@@ -1,0 +1,24 @@
+{
+  "generatedAtUtc": "2026-12-18T13:30:26.483Z",
+  "glBackend": "swangle",
+  "cpus": 4,
+  "compositionId": "EP001-FinalMaster-1080p",
+  "file": "projects/EP001_THE_IMPOSSIBLE_MOLECULE/exports/SAN_EP001_MASTER_1X_1080x1920.mp4",
+  "bytes": 64146206,
+  "expectedFrames": 2798,
+  "actualFrames": 2798,
+  "frameCountMatches": true,
+  "renderTimeMs": 1112112,
+  "renderSpeedFps": 2.52,
+  "nodePeakRssMb": 275,
+  "ffprobeStream": {
+    "codec_name": "h264",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "duration": "93.266667",
+    "nb_read_frames": "2798"
+  },
+  "totalWallMs": 1177591
+}

@@ -1,7 +1,7 @@
 # PROJECT_STATE.md — SaniaVerse Studio
 
 **Last Updated**: 2026-12-18  
-**Current Phase**: `PHASE 07 — FULL EPISODE ASSEMBLY & LIP-SYNC (COMPLETE; AWAITING 1080p MASTER APPROVAL)`  
+**Current Phase**: `EP001 FINAL MASTER COMPLETE (1080×1920 @ 30 FPS, 1.2x, -16 LUFS)`  
 **Active Episode**: `EP001_THE_IMPOSSIBLE_MOLECULE`
 
 ## Completed (Phases 00 – 05B)
@@ -23,5 +23,9 @@
 - [x] Assembled all 25 shots (`2,798` frames, `93.2667s @ 30 FPS`) in `EP001FullAssembly.tsx`, muted Flow native audio tracks, and muxed sample-exact `48 kHz` narration + ducked ambience/SFX (`SAN_EP001_PHASE07_FULL_PREVIEW_540x960.mp4`).
 - [x] Exported Visual QA, Audio QA, and Lip-Sync QA reports; transferred `540×960` preview to Android; Codespace stopped.
 
-## Pending (Next Phase — Final 1080×1920 Master Upon Approval)
-- [ ] Render `1080×1920` (`30 FPS`, H.264 + AAC `48 kHz`) final master after user review and approval of `SAN_EP001_PHASE07_FULL_PREVIEW_540x960.mp4`.
+## Completed (Final 1080×1920 Master)
+- [x] Resolved Wav2Lip commercial licensing restriction: excluded non-commercial Wav2Lip from final delivery and used commercially permitted Google Flow presenter plates (`SH07`, `SH25`).
+- [x] Built 14-asset CC0 1.0 SaniaVerse SFX & Ambience library (`assets/audio/SFX_LIBRARY_MANIFEST.json`, zero Dastaan Studio reuse).
+- [x] Rendered native `1080×1920 @ 30 FPS` (`2,798` frames) on Codespace (`EP001-FinalMaster-1080p`, `swangle`), then accelerated video (`setpts=PTS/1.2`) and `48 kHz` mix (`atempo=1.2`, pitch-preserving) together to `77.723 s`.
+- [x] Mastered audio to `-16.0 LUFS` / `-1.5 dBTP` (`AAC 48 kHz stereo`) and exported `SAN_EP001_FINAL_1080x1920.mp4` to Android (`/storage/emulated/0/SaniaVerseStudio/.../exports/`).
+- [x] Verified decode, A/V QA, label readability, and `Shutdown` Codespace state.
